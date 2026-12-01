@@ -128,6 +128,14 @@
       "title": "Put Gemini to work for you",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
     },
+    "google-ai-blog:35b69391322d1f0f1a6d47d1ed04652f237b8b37": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-11-30/We're rolling out a new model training control for Search Services History.md",
+      "published": "2026-11-30T15:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
     "google-ai-blog:459a57b4750adf481f4fa55659448bcf83789fd8": {
       "first_seen": "2026-11-13T01:59:13.004788+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-11-12/Google Search gets a major upgrade with Gemini 4 Hydrogen.md",
@@ -239,6 +247,14 @@
       "source": "Google AI Blog",
       "title": "Google Beam expands with new regions, partners, and customers",
       "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/"
+    },
+    "google-ai-blog:8aca65860ea3c35037b287e7791a8033e20d0ba0": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-11-30/How agents are reshaping software engineering.md",
+      "published": "2026-11-30T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     "google-ai-blog:8d6c7c64bc8598955fbc17599724370b545a950a": {
       "first_seen": "2026-11-25T04:23:37.744508+00:00",
@@ -1168,6 +1184,14 @@
       "title": "Legora is building the agentic operating system for legal work",
       "url": "https://openai.com/index/legora"
     },
+    "openai-news:42e75c4eeacc3a395544ca7642b778bcebbce2c0": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-11-30/People must remain in control of the future.md",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
     "openai-news:44f61163770f758b1f0f7a7a6d001be1ca835622": {
       "first_seen": "2026-09-01T00:41:30.291545+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-08-31/A milestone in expanding access to AI.md",
@@ -1351,6 +1375,14 @@
       "source": "OpenAI News",
       "title": "Introducing the Australian Youth Safety Blueprint",
       "url": "https://openai.com/index/australian-youth-safety-blueprint"
+    },
+    "openai-news:56ed04547c658dca4b8f5bcd613a244341bac803": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-11-30/Netomi unlocks the agentic web for the enterprise.md",
+      "published": "2026-11-30T08:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
     },
     "openai-news:57e276283c193e59268986f47b5c41859b0e7301": {
       "first_seen": "2026-08-28T05:30:34.018543+00:00",
@@ -2752,6 +2784,14 @@
       "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
       "url": "https://openai.com/index/third-moment-research"
     },
+    "openai-news:e1c113cf7eac76ad208c96511da03cf3b81e804c": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-11-30/Smart Biz iT builds a cyber coach for small businesses with dots.md",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
     "openai-news:e29ac258c013c12c7631d54deada12189b653035": {
       "first_seen": "2026-11-20T02:27:00.572489+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-11-19/Explore the Codex Security Plugin.md",
@@ -3584,6 +3624,14 @@
       "title": "Microsoft Advertising Rolls Out AI Max Globally via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/microsoft-advertising-rolls-out-ai-max-globally/586459/"
     },
+    "search-engine-journal:1d7ab365c93810bb0fdaa971fb0381d48b69b9e7": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/AI Content Needs A Context Layer – 7 Assets Competitors Can’t Copy.md",
+      "published": "2026-11-30T15:00:51+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI Content Needs A Context Layer – 7 Assets Competitors Can’t Copy",
+      "url": "https://www.searchenginejournal.com/how-to-build-the-context-layer-that-makes-ai-content-non-commodity/595011/"
+    },
     "search-engine-journal:1d865515497fa8544223f61790142c2e18d142b1": {
       "first_seen": "2026-08-17T21:47:12.415274+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-17/AI Assistants Are Choosing Local Businesses For Your Customers via @sejournal, @MattGSouthern.md",
@@ -3599,6 +3647,14 @@
       "source": "Search Engine Journal",
       "title": "AI Content Marketing For Agencies: 6 Ways To Stay Competitive Right Now",
       "url": "https://www.searchenginejournal.com/content-marketing-agencies-ai-contentworkshop-spcs/581935/"
+    },
+    "search-engine-journal:1e368ebf018f4b71be7dd99c660a5b06493b90a1": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern.md",
+      "published": "2026-11-30T17:30:50+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google To Turn On PMax Image Extraction By Default Starting Dec. 4 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-pmax-image-extraction-default/599475/"
     },
     "search-engine-journal:1e7e1029e8c66a5cdc244287eb9eae7bd2ef5dca": {
       "first_seen": "2026-07-23T22:31:00.448317+00:00",
@@ -3647,6 +3703,14 @@
       "source": "Search Engine Journal",
       "title": "Google Analytics Adds App Conversions To Cross-Channel Reports via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-analytics-app-conversions-cross-channel-reports/591558/"
+    },
+    "search-engine-journal:1fa337d06ac5ae6d73ea5969d8097098bbf00683": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern.md",
+      "published": "2026-11-30T16:48:02+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/"
     },
     "search-engine-journal:2010f05196045daede045361267d83bca5b3c5e8": {
       "first_seen": "2026-08-22T21:43:19.607238+00:00",
@@ -4200,6 +4264,14 @@
       "title": "ChatGPT Ads Are Growing Fast – But Are Advertisers Seeing Results? via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/chatgpt-ads-are-growing-fast-but-are-advertisers-seeing-results/598052/"
     },
+    "search-engine-journal:36f30759956bcd3a4b7f9515e048df8f5f7edaad": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-01/Local SEO In 2027 Which KPIs Should Guide Your Strategy [Webinar] via @sejournal, @hethr_campbell.md",
+      "published": "2026-12-01T08:45:01+00:00",
+      "source": "Search Engine Journal",
+      "title": "Local SEO In 2027: Which KPIs Should Guide Your Strategy? [Webinar] via @sejournal, @hethr_campbell",
+      "url": "https://www.searchenginejournal.com/local-seo-in-2027-which-kpis-should-guide-your-strategy/599515/"
+    },
     "search-engine-journal:373d94ea3eaad0da308785b427cdb20d04dda044": {
       "first_seen": "2026-11-22T01:27:45.625038+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-21/WordPress Random Redirects, Branded API Data & CDN Advice – SEO Pulse via @sejournal, @MattGSouthern.md",
@@ -4263,6 +4335,14 @@
       "source": "Search Engine Journal",
       "title": "Beyond Brand Sovereignty: How To Build An AI-Ready Source Of Truth via @sejournal, @billhunt",
       "url": "https://www.searchenginejournal.com/beyond-brand-sovereignty-how-to-build-an-ai-ready-source-of-truth/582266/"
+    },
+    "search-engine-journal:39eb8b8552d0b3a06e3cc3e63dd5d4ca99b92120": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster.md",
+      "published": "2026-11-30T09:20:31+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s New Documentation Shows How AI Search Ranks Web Pages via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/"
     },
     "search-engine-journal:39efbaeebc554d2caa08d502ed1906594d6948f2": {
       "first_seen": "2026-11-24T05:23:13.943601+00:00",
@@ -5136,6 +5216,14 @@
       "title": "China Wrote The First GEO Rulebook After A TV Scandal – Western SEOs Should Take Notes via @sejournal, @MPentzek",
       "url": "https://www.searchenginejournal.com/china-wrote-the-first-geo-rulebook-after-a-tv-scandal-western-seos-should-take-notes/593199/"
     },
+    "search-engine-journal:62739f717b7e123aff5c2e22a476bb43814cabc4": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe.md",
+      "published": "2026-11-30T20:00:19+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/"
+    },
     "search-engine-journal:627c8ca818e5a7191c001ee136b8851649b4a5d7": {
       "first_seen": "2026-08-12T22:08:28.212173+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-12/Automattic Fires Back At WP Engine’s Motion For Sanctions via @sejournal, @martinibuster.md",
@@ -5864,6 +5952,14 @@
       "title": "InMotion Cloud Debuts Fixed-Price Managed Cloud via @sejournal, @inmotionhosting",
       "url": "https://www.searchenginejournal.com/inmotion-cloud-debuts-fixed-price-managed-private-cloud-spn/587527/"
     },
+    "search-engine-journal:82b72c471e08243efa7e301ccd3fda0036fe46db": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027.md",
+      "published": "2026-11-30T13:00:48+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI Shopping Agents Are Starting To Buy – 7 Website Fixes For 2027",
+      "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/"
+    },
     "search-engine-journal:83fe46fb519f5cdb45059f3d833b40358ec9fb8a": {
       "first_seen": "2026-08-11T22:10:16.282913+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-11/The Metric Most SEOs Are Still Not Measuring In The Age Of AI via @sejournal, @SequinsNsearch.md",
@@ -6583,6 +6679,14 @@
       "source": "Search Engine Journal",
       "title": "Google Says Target Frequency Can Mix Non-Skippable Ads & Shorts via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-target-frequency-non-skippable-shorts/597333/"
+    },
+    "search-engine-journal:a7d37c971b2046ed58f1b25afafd15b2a616f588": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-01/Negative Search Result Removal DIY, Lawyer, Or Reputation Firm via @sejournal, @EraseDotCom.md",
+      "published": "2026-12-01T06:00:14+00:00",
+      "source": "Search Engine Journal",
+      "title": "Negative Search Result Removal: DIY, Lawyer, Or Reputation Firm? via @sejournal, @EraseDotCom",
+      "url": "https://www.searchenginejournal.com/remove-negative-search-results-erase-spa/594582/"
     },
     "search-engine-journal:a7f5cec4d99f59f0ab05bc3ca5409083ee0e83c4": {
       "first_seen": "2026-09-09T23:23:40.610777+00:00",
@@ -8144,6 +8248,14 @@
       "title": "Trust As A Conversion Lever: How To Test Credibility In A Regulated Industry",
       "url": "https://www.searchenginejournal.com/trust-as-a-conversion-lever-how-to-test-credibility-in-a-regulated-industry/589232/"
     },
+    "search-engine-journal:eb45b171b220c78bf6307a2349e2fd332ddbd5e7": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-11-30/Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern.md",
+      "published": "2026-11-30T18:57:17+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/"
+    },
     "search-engine-journal:ec83114f703734571dce8dcf1802aa3a3801d6ca": {
       "first_seen": "2026-07-22T22:32:54.477338+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-22/Why AI Content Stopped Working & What To Do About It [Watch Now] via @sejournal, @hethr_campbell.md",
@@ -8928,6 +9040,14 @@
       "title": "Semrush reviews: What people say about the platform",
       "url": "https://www.semrush.com/blog/semrush-reviews/"
     },
+    "semrush-blog:7bd977a3a7615e8a9856953ef6826ac0e69f9635": {
+      "first_seen": "2026-12-01T10:01:47.505539+00:00",
+      "path": "GEO-SEO News/Semrush Blog/2026-11-30/Reddit strategy for AI visibility What's changed for 2027.md",
+      "published": "2026-11-30T10:55:00+00:00",
+      "source": "Semrush Blog",
+      "title": "Reddit strategy for AI visibility: What's changed for 2027?",
+      "url": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/"
+    },
     "semrush-blog:7c35a944048ed18e7ced1b3b9f75d673eb2291e8": {
       "first_seen": "2026-07-27T22:33:28.881080+00:00",
       "path": "GEO-SEO News/Semrush Blog/2026-07-27/How to determine AI visibility ROI and revenue impact.md",
@@ -9265,6 +9385,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-11-29T02:23:13.808476+00:00",
+  "last_run_at": "2026-12-01T10:01:47.505539+00:00",
   "version": 1
 }

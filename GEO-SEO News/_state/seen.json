@@ -136,6 +136,14 @@
       "title": "We're rolling out a new model training control for Search Services History.",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     },
+    "google-ai-blog:37e2b0d2c2bfc499522ef25f77438fad0542efae": {
+      "first_seen": "2026-12-04T10:43:26.323607+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-03/The latest AI news we announced in November 2026.md",
+      "published": "2026-12-03T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
     "google-ai-blog:459a57b4750adf481f4fa55659448bcf83789fd8": {
       "first_seen": "2026-11-13T01:59:13.004788+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-11-12/Google Search gets a major upgrade with Gemini 4 Hydrogen.md",
@@ -3199,6 +3207,14 @@
       "source": "Search Engine Journal",
       "title": "Bing Webmaster Tools Sorts AI Search Queries Into Topics via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/bing-webmaster-tools-topics-portfolio-ai-performance/592874/"
+    },
+    "search-engine-journal:0145204fa6fa3e8569daf1f1f4c62e22caf96ad4": {
+      "first_seen": "2026-12-04T10:43:26.323607+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-04T02:57:41+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/"
     },
     "search-engine-journal:014551d09c6fa2e08a453ec7021f7d1b481df7a7": {
       "first_seen": "2026-11-18T02:58:54.779587+00:00",
@@ -8416,6 +8432,14 @@
       "title": "How To Restructure Your Marketing Team & Budget For The AI-Search Era",
       "url": "https://www.searchenginejournal.com/how-to-restructure-your-marketing-team-budget-for-the-ai-search-era/586153/"
     },
+    "search-engine-journal:e6c7ea437d03869d241c3bc67a2572f3ba78c3ca": {
+      "first_seen": "2026-12-04T10:43:26.323607+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-04T02:24:36+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s Core Update Saw Blog Traffic Fall As Store Pages Gained via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/"
+    },
     "search-engine-journal:e78ba2ce868ba6909ad4ebfbff87823987c4da26": {
       "first_seen": "2026-08-15T21:42:37.965691+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-15/ChatGPT’s Index, GA Benchmarks, Google Refiles Complaint – SEO Pulse via @sejournal, @MattGSouthern.md",
@@ -9729,6 +9753,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-03T21:02:24.969191+00:00",
+  "last_run_at": "2026-12-04T10:43:26.323607+00:00",
   "version": 1
 }

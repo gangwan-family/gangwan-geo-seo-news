@@ -1648,6 +1648,14 @@
       "title": "Disrupting a coordinated model-distillation campaign",
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign"
     },
+    "openai-news:6c7d117aaa8ba0fcb7505ee00f489d52b74dc320": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-04/Sierra completes 3 months of work in 2 days with Codex.md",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
     "openai-news:6cab9c8cd38347e314ec19080853721e61b4aabd": {
       "first_seen": "2026-11-19T02:41:06.811446+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-11-18/Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT.md",
@@ -2151,6 +2159,14 @@
       "source": "OpenAI News",
       "title": "Two years of OpenAI Academy",
       "url": "https://openai.com/index/two-years-of-openai-academy"
+    },
+    "openai-news:9d208886566157201476ec2257b0891d4e120b65": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-04/Expanding AI access for California’s public servants.md",
+      "published": "2026-12-04T16:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     "openai-news:9db4940a53f868400a117abeba82d09071409b87": {
       "first_seen": "2026-10-16T23:43:42.089221+00:00",
@@ -3672,6 +3688,14 @@
       "title": "The Keyword Universe Was Always Smaller Than We Thought via @sejournal, @DuaneForrester",
       "url": "https://www.searchenginejournal.com/the-keyword-universe-was-always-smaller-than-we-thought/586065/"
     },
+    "search-engine-journal:186df5a4f5419ff561f05880995664db33bc1188": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Google Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-04T17:08:08+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/"
+    },
     "search-engine-journal:1891c2f39e278c09e4be6c018bed55ca2a702fc6": {
       "first_seen": "2026-11-05T01:33:38.238538+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-04/Businesses Treat Your AI Agent 3 Different Ways via @sejournal, @slobodanmanic.md",
@@ -4095,6 +4119,14 @@
       "source": "Search Engine Journal",
       "title": "Shopify CEO: Peer Ratings On AI Use ‘Didn’t Matter’ via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/shopify-ceo-ai-peer-review-ratings/595379/"
+    },
+    "search-engine-journal:27bb2148981795bd79287490e6e0254b9d6fa7e5": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-04T15:20:38+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/"
     },
     "search-engine-journal:291450ff8dd4f1761120f4f36274817ab609300e": {
       "first_seen": "2026-09-14T23:55:09.799509+00:00",
@@ -6072,6 +6104,14 @@
       "title": "The Link Building Graveyard: What To Bury & What Still Wins via @sejournal, @hethr_campbell",
       "url": "https://www.searchenginejournal.com/the-link-building-graveyard-what-to-bury-what-still-wins-recap/593932/"
     },
+    "search-engine-journal:7ea88d99bf5172d52339d170da413827b99a2f49": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Blind Spot In AI Tracking Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-04T13:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/"
+    },
     "search-engine-journal:7eb225535a48a2e5593fcee5a626fe7b0c466421": {
       "first_seen": "2026-09-22T00:11:50.118725+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-09-21/How To Find The Sources Shaping AI Answers In Your Industry via @sejournal, @hethr_campbell.md",
@@ -7408,6 +7448,14 @@
       "title": "The AI Search Measurement Gap Brands Must Close In 2027 And Beyond via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/the-ai-search-measurement-gap-brands-must-close-in-2027-and-beyond/593881/"
     },
+    "search-engine-journal:b60e4e419183cbe0bcce132205ee4dc20fd707c0": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Google’s Generative AI Click Reports In GSC What You Can Do With This Information via @sejournal, @marie_haynes.md",
+      "published": "2026-12-04T18:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/"
+    },
     "search-engine-journal:b71dadb7d79dec165ddb23a8a7337165c312dad5": {
       "first_seen": "2026-11-28T03:23:31.757623+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-27/Google Says Promotion Mode Now Supports Shopping Campaigns via @sejournal, @MattGSouthern.md",
@@ -8128,6 +8176,14 @@
       "title": "Google Answers If Updates Come With Actionable SEO Signals via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-answers-if-updates-come-with-actionable-seo-signals/587432/"
     },
+    "search-engine-journal:d83550d0a96d658e0426285eb1731d6d42aa14e8": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe.md",
+      "published": "2026-12-04T15:00:45+00:00",
+      "source": "Search Engine Journal",
+      "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/"
+    },
     "search-engine-journal:d9afd72262828bc3acd9e71e0b4a8485e8cb15d5": {
       "first_seen": "2026-10-28T00:36:07.961291+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-27/Google Privacy Update Lets Connected Apps Shape AI Mode Ads via @sejournal, @brookeosmundson.md",
@@ -8719,6 +8775,14 @@
       "source": "Search Engine Journal",
       "title": "Google’s Q3 2026 Earnings Call: Search & AI Are Merging Into One Unified Product via @sejournal, @marie_haynes",
       "url": "https://www.searchenginejournal.com/googles-q3-2026-earnings-call-search-ai-are-merging-into-one-unified-product/595484/"
+    },
+    "search-engine-journal:f2a614f396c5ea60710cd7f69e51220879fae639": {
+      "first_seen": "2026-12-05T02:57:34.452132+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc.md",
+      "published": "2026-12-04T20:00:06+00:00",
+      "source": "Search Engine Journal",
+      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/"
     },
     "search-engine-journal:f2d4ed8c0cf629e105bbf6451723c4aebfac64a1": {
       "first_seen": "2026-10-06T01:48:26.774888+00:00",
@@ -9753,6 +9817,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-04T10:43:26.323607+00:00",
+  "last_run_at": "2026-12-05T02:57:34.452132+00:00",
   "version": 1
 }

@@ -62,9 +62,9 @@
             "date": "2026-12-05",
             "day": 5,
             "in_month": true,
-            "has_posts": false,
-            "count": 0,
-            "url": ""
+            "has_posts": true,
+            "count": 2,
+            "url": "/date/2026-12-05/"
           },
           {
             "date": "2026-12-06",
@@ -309,6 +309,16 @@
         ]
       ],
       "days": [
+        {
+          "date": "2026-12-05",
+          "day": 5,
+          "count": 2,
+          "url": "/date/2026-12-05/",
+          "sources": [
+            "OpenAI News",
+            "Search Engine Journal"
+          ]
+        },
         {
           "date": "2026-12-04",
           "day": 4,
@@ -698,9 +708,9 @@
             "date": "2026-12-05",
             "day": 5,
             "in_month": false,
-            "has_posts": false,
-            "count": 0,
-            "url": ""
+            "has_posts": true,
+            "count": 2,
+            "url": "/date/2026-12-05/"
           },
           {
             "date": "2026-12-06",

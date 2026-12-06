@@ -1872,6 +1872,14 @@
       "title": "ChatGPT Plus for veterans and servicemembers",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans"
     },
+    "openai-news:819f28e69b8a52d5d55e29ca6c75fe4ef82a2d51": {
+      "first_seen": "2026-12-06T02:29:53.552517+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-05/Joint statement from OpenAI and Anthropic on recent advances in cryptography.md",
+      "published": "2026-12-05T09:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
     "openai-news:829e237a888dfb1db7a5721c66a265431ed0f320": {
       "first_seen": "2026-08-25T21:50:45.285434+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-08-25/The full stack behind abundant intelligence.md",
@@ -3671,6 +3679,14 @@
       "source": "Search Engine Journal",
       "title": "How AI Search Trends Are Changing PPC Campaign Structures – Ask A PPC via @sejournal, @navahf",
       "url": "https://www.searchenginejournal.com/how-ai-search-trends-are-changing-ppc-campaign-structures-ask-a-ppc/584004/"
+    },
+    "search-engine-journal:16529a5550ef4bee18ef4778eef1020ab64661a7": {
+      "first_seen": "2026-12-06T02:29:53.552517+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-05/Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-05T13:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/"
     },
     "search-engine-journal:17413527ffa88c57c32316e7dedf1afdad898455": {
       "first_seen": "2026-10-17T23:15:02.741070+00:00",
@@ -9817,6 +9833,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-05T02:57:34.452132+00:00",
+  "last_run_at": "2026-12-06T02:29:53.552517+00:00",
   "version": 1
 }

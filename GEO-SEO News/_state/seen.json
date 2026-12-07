@@ -5312,6 +5312,14 @@
       "title": "Search Console Uses Block Flattening For AIOs, Forget Position & Focus On Outcomes via @sejournal, @TaylorDanRW",
       "url": "https://www.searchenginejournal.com/search-console-uses-block-flattening-for-aios-forget-position-focus-on-outcomes/589582/"
     },
+    "search-engine-journal:5b2acbdcd539519cd6b6ff2bc45a676898eb5ad5": {
+      "first_seen": "2026-12-07T02:43:51.464784+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-06/Marvin Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson.md",
+      "published": "2026-12-06T21:33:11+00:00",
+      "source": "Search Engine Journal",
+      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/"
+    },
     "search-engine-journal:5b7a52a1c3f3544ba4490a1fed65c42d5d101f6c": {
       "first_seen": "2026-12-03T21:02:24.969191+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-12-03/Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1.md",
@@ -9833,6 +9841,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-06T02:29:53.552517+00:00",
+  "last_run_at": "2026-12-07T02:43:51.464784+00:00",
   "version": 1
 }

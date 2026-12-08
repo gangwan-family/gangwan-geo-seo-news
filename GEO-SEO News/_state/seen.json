@@ -384,6 +384,14 @@
       "title": "Gemini API Managed Agents: 3.6 Flash, hooks, and more",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/"
     },
+    "google-ai-blog:be4a6b22ba43fe0bd60573a7064cdffd039e5eb1": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-07/Join Google and Kaggle’s new AI Evaluation Intensive.md",
+      "published": "2026-12-07T18:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
     "google-ai-blog:be77c96c39b4ea3e55fc1a7cf334d1031b6ec99e": {
       "first_seen": "2026-10-27T00:38:14.123295+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-10-26/Our newest AI Quest Mapping the human brain.md",
@@ -3632,6 +3640,14 @@
       "title": "How to Submit Your Website to ChatGPT Business Hub via @sejournal, @vahandev",
       "url": "https://www.searchenginejournal.com/submit-website-chatgpt/596785/"
     },
+    "search-engine-journal:14faae2f634e5007397341c30edfb0182a785351": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands.md",
+      "published": "2026-12-07T13:00:26+00:00",
+      "source": "Search Engine Journal",
+      "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
+      "url": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/"
+    },
     "search-engine-journal:150015459bf3eee1a425fd7a774cff47619c684f": {
       "first_seen": "2026-08-25T21:50:45.285434+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-25/Google Local Services Ads Are Moving To Performance Max What To Check First.md",
@@ -3727,6 +3743,14 @@
       "source": "Search Engine Journal",
       "title": "Google Adds Local Businesses To EEA Search Result Units via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-adds-local-businesses-to-eea-search-result-units/589955/"
+    },
+    "search-engine-journal:18f3bc4f6e6ed64a65db807d81b88e379447ec6a": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-07T08:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/"
     },
     "search-engine-journal:1a488163f230023e69e8c19eb5781e5339c69c22": {
       "first_seen": "2026-08-18T21:44:32.657208+00:00",
@@ -4647,6 +4671,14 @@
       "source": "Search Engine Journal",
       "title": "LLMs Are Time Machines That Don’t Tell You How Far You Went via @sejournal, @DuaneForrester",
       "url": "https://www.searchenginejournal.com/llms-are-time-machines-that-dont-tell-you-how-far-you-went/590090/"
+    },
+    "search-engine-journal:3beaebaf0ff6d4ec90fe70fbe90f82c807e43014": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Before You Finalize Your 2027 Search Plan, Join Us [Free Event].md",
+      "published": "2026-12-07T15:41:51+00:00",
+      "source": "Search Engine Journal",
+      "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
+      "url": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/"
     },
     "search-engine-journal:3c166287df8e0950ef2602b778b9072bc2865a16": {
       "first_seen": "2026-10-06T01:48:26.774888+00:00",
@@ -6360,6 +6392,14 @@
       "title": "Llms.txt V2 Adds Formal Markdown Linking For AI Agents via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/llms-txt-v2-formal-markdown-linking-ai-agents/586119/"
     },
+    "search-engine-journal:8a8ccc5e9983740a1f6314f1e2e354607500a74d": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Forget Google Zero, The Real Threat Is Discover Zero.md",
+      "published": "2026-12-07T20:00:30+00:00",
+      "source": "Search Engine Journal",
+      "title": "Forget Google Zero, The Real Threat Is Discover Zero",
+      "url": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/"
+    },
     "search-engine-journal:8aa87f3407864cc8cf0f73e052fe682da83a0c5a": {
       "first_seen": "2026-11-11T01:20:18.889909+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-10/Meta Paused Its New Business Terms, And Businesses Should Plan As If It Never Gets Better via @sejournal, @slobodanmanic.md",
@@ -6920,6 +6960,14 @@
       "title": "Google Makes Gemini 4 Hydrogen The Default Model In AI Mode via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/"
     },
+    "search-engine-journal:a2306a1ac7a773a2ba583d31cc690aa848bb6aaa": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/GA4 Data For ChatGPT Ads What OpenAI Imports From Your Property via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-07T11:00:27+00:00",
+      "source": "Search Engine Journal",
+      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/"
+    },
     "search-engine-journal:a233907c990a81733c871505dde811c209b2cbda": {
       "first_seen": "2026-11-13T01:59:13.004788+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-12/Does The Affiliate Model Survive Checkout Inside AI Mode And Gemini – Ask An SEO via @sejournal, @rollerblader.md",
@@ -6999,6 +7047,22 @@
       "source": "Search Engine Journal",
       "title": "Google DeepMind Develops New AI Search Ranking Model via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-deepmind-develops-new-ai-search-ranking-model/589062/"
+    },
+    "search-engine-journal:a71856fb36bc82fb948b399fe2987bb053421877": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson.md",
+      "published": "2026-12-07T20:58:04+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/"
+    },
+    "search-engine-journal:a75932bf2bd22965fd7f23994c876f2850931881": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic.md",
+      "published": "2026-12-07T18:00:44+00:00",
+      "source": "Search Engine Journal",
+      "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
+      "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/"
     },
     "search-engine-journal:a7bd8cf6862c3a05e63788aa2d3ba0d992989168": {
       "first_seen": "2026-11-14T01:31:15.977411+00:00",
@@ -8200,6 +8264,14 @@
       "title": "Google Answers If Updates Come With Actionable SEO Signals via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-answers-if-updates-come-with-actionable-seo-signals/587432/"
     },
+    "search-engine-journal:d801ae1e69021f49a45d7154bd238eeca8fc1ada": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-07T09:30:03+00:00",
+      "source": "Search Engine Journal",
+      "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/"
+    },
     "search-engine-journal:d83550d0a96d658e0426285eb1731d6d42aa14e8": {
       "first_seen": "2026-12-05T02:57:34.452132+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-12-04/Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe.md",
@@ -8303,6 +8375,14 @@
       "source": "Search Engine Journal",
       "title": "How Do I Keep Control As Platforms Automate My Account? – Ask A PPC via @sejournal, @navahf",
       "url": "https://www.searchenginejournal.com/ask-a-ppc-how-do-i-keep-control-as-platforms-automate-my-account/587340/"
+    },
+    "search-engine-journal:df3ea012284d6c349b4031492a490779565aecfa": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe.md",
+      "published": "2026-12-07T15:00:33+00:00",
+      "source": "Search Engine Journal",
+      "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/"
     },
     "search-engine-journal:dfa2ee62a7633433ec92c6601810c37f2050849f": {
       "first_seen": "2026-09-15T23:33:47.182666+00:00",
@@ -8631,6 +8711,14 @@
       "source": "Search Engine Journal",
       "title": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/"
+    },
+    "search-engine-journal:ebb8de1b5d7ec41578a8936ba0dfec88350cfab5": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-07/Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-07T06:30:48+00:00",
+      "source": "Search Engine Journal",
+      "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/"
     },
     "search-engine-journal:ec83114f703734571dce8dcf1802aa3a3801d6ca": {
       "first_seen": "2026-07-22T22:32:54.477338+00:00",
@@ -9288,6 +9376,14 @@
       "title": "We rebuilt SEOquake, Semrush’s free SEO Chrome extension",
       "url": "https://www.semrush.com/blog/seoquake-relaunch/"
     },
+    "semrush-blog:48af7b309a4fe01319b71384ea33d4f895611226": {
+      "first_seen": "2026-12-08T07:10:46.792436+00:00",
+      "path": "GEO-SEO News/Semrush Blog/2026-12-07/Google Search Console now reports AI search clicks.md",
+      "published": "2026-12-07T12:03:00+00:00",
+      "source": "Semrush Blog",
+      "title": "Google Search Console now reports AI search clicks",
+      "url": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/"
+    },
     "semrush-blog:4a3942774a29f7a47d9f0527e84d7f4654f74e54": {
       "first_seen": "2026-09-18T23:25:06.353737+00:00",
       "path": "GEO-SEO News/Semrush Blog/2026-09-18/Cloudflare's AI training block now spares Googlebot.md",
@@ -9841,6 +9937,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-07T02:43:51.464784+00:00",
+  "last_run_at": "2026-12-08T07:10:46.792436+00:00",
   "version": 1
 }

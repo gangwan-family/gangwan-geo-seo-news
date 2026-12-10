@@ -152,6 +152,14 @@
       "title": "The latest AI news we announced in November 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
+    "google-ai-blog:3c6f4e39276214598670023f272fd3fd12580deb": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-09/We’re co-designing an AI research assistant for policymakers.md",
+      "published": "2026-12-09T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    },
     "google-ai-blog:459a57b4750adf481f4fa55659448bcf83789fd8": {
       "first_seen": "2026-11-13T01:59:13.004788+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-11-12/Google Search gets a major upgrade with Gemini 4 Hydrogen.md",
@@ -488,6 +496,14 @@
       "title": "Recreating a 70-year love story frame by frame",
       "url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/"
     },
+    "google-ai-blog:ede7fc8631d5ca6348da596869dd58f29319dbed": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-09/Try your Google AI Ultra plan in eligible coding agents.md",
+      "published": "2026-12-09T22:30:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
     "google-ai-blog:ef87e3b0ab280005796cf621bc681086c5364c3c": {
       "first_seen": "2026-08-17T21:47:12.415274+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-08-17/Get closer to the game with Gemini and Pixel.md",
@@ -591,6 +607,14 @@
       "source": "Google Search Central Blog",
       "title": "New filtering and reporting capabilities in the Search Analytics API",
       "url": "https://developers.google.com/search/blog/2026/11/search-analytics-api-update"
+    },
+    "google-search-central-blog:cd827f07c201e7d12b9a7685fe1f5c71b8cfa8c0": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Google Search Central Blog/2026-12-09/Generative AI performance data and platform properties in the Search Console API.md",
+      "published": "2026-12-09T00:00:00+00:00",
+      "source": "Google Search Central Blog",
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms"
     },
     "google-search-central-blog:ece209ba23a89884da6ecbd8ae3eac5e0f89d41b": {
       "first_seen": "2026-08-29T03:12:57.517440+00:00",
@@ -1455,6 +1479,14 @@
       "source": "OpenAI News",
       "title": "Circles powers telco personalization with OpenAI technology",
       "url": "https://openai.com/index/circles"
+    },
+    "openai-news:550e879ddd76b94f5d6c0e29fa01e9f13fb6a525": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-09/OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm.md",
+      "published": "2026-12-09T18:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     "openai-news:559b0cf1119746d24724b9d0e19761800b6e48fa": {
       "first_seen": "2026-09-19T23:16:36.293031+00:00",
@@ -2656,6 +2688,14 @@
       "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
       "url": "https://openai.com/index/stampli"
     },
+    "openai-news:cb517d005a3843494079baa49b6d82d91621f321": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-09/How Mazda and OpenAI are rethinking automotive design with Astra.md",
+      "published": "2026-12-09T16:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
     "openai-news:cb99e2baa62e786645f381f533d6d9f307017a54": {
       "first_seen": "2026-11-20T02:27:00.572489+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-11-19/See PR scans in action.md",
@@ -3000,6 +3040,14 @@
       "title": "The Silent Consensus",
       "url": "https://openai.com/index/the-silent-consensus"
     },
+    "openai-news:e76431827bf285bad09ae573485af7883f9380b9": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-09/How much water and electricity does AI use.md",
+      "published": "2026-12-09T09:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
     "openai-news:eb7708c5f537ab79bfe683ac06695862c6627f7a": {
       "first_seen": "2026-10-27T00:38:14.123295+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-10-26/How Fanatics and OpenAI streamline the fan experience.md",
@@ -3336,6 +3384,14 @@
       "title": "Optimizely Says Attacker Used A Signup Flaw To Inject Malware via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/optimizely-signup-flaw-malware/597839/"
     },
+    "search-engine-journal:03610f8a42db5bc2c4e8a92ac17148c8b1fcca59": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh.md",
+      "published": "2026-12-09T13:00:28+00:00",
+      "source": "Search Engine Journal",
+      "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/"
+    },
     "search-engine-journal:0388e68beeec68eb1adc9694d5fa37b48af3a413": {
       "first_seen": "2026-08-30T23:38:25.082357+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-30/Rank Math WordPress Plugin Accused Of Secretly Taking Admin Access via @sejournal, @martinibuster.md",
@@ -3511,6 +3567,14 @@
       "source": "Search Engine Journal",
       "title": "The Conversion Setup Errors That Break Smart Bidding",
       "url": "https://www.searchenginejournal.com/the-conversion-setup-errors-that-break-smart-bidding/584671/"
+    },
+    "search-engine-journal:0c40082974cc3e22fd060339e06c367e9ea29d5a": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/The Grand Bargain Is Broken A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt.md",
+      "published": "2026-12-09T15:00:40+00:00",
+      "source": "Search Engine Journal",
+      "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
+      "url": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/"
     },
     "search-engine-journal:0d7f95a16d8db937d35c1157b815da421996fcf6": {
       "first_seen": "2026-10-15T23:43:55.433657+00:00",
@@ -3775,6 +3839,14 @@
       "source": "Search Engine Journal",
       "title": "The Keyword Universe Was Always Smaller Than We Thought via @sejournal, @DuaneForrester",
       "url": "https://www.searchenginejournal.com/the-keyword-universe-was-always-smaller-than-we-thought/586065/"
+    },
+    "search-engine-journal:1823bce8f89b122dcf4d285a3b360e6d574fe81d": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/Why Does AI Recommend Different Brands In Different Languages.md",
+      "published": "2026-12-09T18:00:56+00:00",
+      "source": "Search Engine Journal",
+      "title": "Why Does AI Recommend Different Brands In Different Languages?",
+      "url": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/"
     },
     "search-engine-journal:186df5a4f5419ff561f05880995664db33bc1188": {
       "first_seen": "2026-12-05T02:57:34.452132+00:00",
@@ -5527,6 +5599,14 @@
       "source": "Search Engine Journal",
       "title": "How To Add Google’s Preferred Sources Button To Your Website via @sejournal, @vahandev",
       "url": "https://www.searchenginejournal.com/add-google-preferred-sources-button-website/586908/"
+    },
+    "search-engine-journal:60fc48b5292834c3a15e2a67bb8ff2a2d096c23c": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster.md",
+      "published": "2026-12-09T12:33:15+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/google-search-inject/600766/"
     },
     "search-engine-journal:6120deefa7d822ac90ebb4aeacf5e38ce1e3f891": {
       "first_seen": "2026-09-01T00:41:30.291545+00:00",
@@ -8368,6 +8448,14 @@
       "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/"
     },
+    "search-engine-journal:d86b283e426b9630147854b26d340e31efdffa50": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes.md",
+      "published": "2026-12-09T20:00:30+00:00",
+      "source": "Search Engine Journal",
+      "title": "November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/"
+    },
     "search-engine-journal:d8d4ffb0efb5c872788d3bf31b9a5a3786ff8e7e": {
       "first_seen": "2026-12-09T05:57:48.668904+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-12-08/Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern.md",
@@ -8375,6 +8463,14 @@
       "source": "Search Engine Journal",
       "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/"
+    },
+    "search-engine-journal:d91318b833b77d00dbeaf414e2bd3e40e5113a6c": {
+      "first_seen": "2026-12-10T09:50:07.072972+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-09/AI Visibility Gaps How To Turn A Backlog Into Shipped Fixes.md",
+      "published": "2026-12-09T06:00:43+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+      "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/"
     },
     "search-engine-journal:d9afd72262828bc3acd9e71e0b4a8485e8cb15d5": {
       "first_seen": "2026-10-28T00:36:07.961291+00:00",
@@ -10041,6 +10137,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-09T05:57:48.668904+00:00",
+  "last_run_at": "2026-12-10T09:50:07.072972+00:00",
   "version": 1
 }

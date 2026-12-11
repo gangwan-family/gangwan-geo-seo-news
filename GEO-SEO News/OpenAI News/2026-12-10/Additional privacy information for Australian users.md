@@ -1,0 +1,66 @@
+---
+title: "Additional privacy information for Australian users"
+source: "OpenAI News"
+published: 2026-12-10T12:00:00+00:00
+fetched_at: 2026-12-11T10:58:36.393440+00:00
+url: "https://openai.com/policies/au-privacy-information"
+guid: "https://openai.com/policies/au-privacy-information"
+---
+
+# Additional privacy information for Australian users
+
+- Source: OpenAI News
+- Published: 2026-12-10
+- URL: https://openai.com/policies/au-privacy-information
+
+## RSS 摘要
+
+Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
+
+## 原文正文
+
+Additional information for Australian users | OpenAI
+
+Try ChatGPT (opens in a new window)
+
+- Foundation (opens in a new window)
+
+Try ChatGPT (opens in a new window)
+
+OpenAI
+
+Select language
+
+Effective date: December 10, 2026
+
+## Additional information for Australian users
+
+We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.
+
+Your personal information may be used by our computer programs to support us in managing our relationship with you, including helping us determine:
+
+Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies;
+
+Whether to flag potentially harmful activity for review and possible referral to law enforcement or other relevant authorities;
+
+Whether we apply age-appropriate protections; and
+
+Your access to models and features, your usage limits, and any refund entitlements in accordance with your plan.
+
+Your personal information may also be used by our computer programs to personalise our services for you, including providing tailored responses and advertising.
+
+The kinds of personal information we may use include:
+
+Your account details and settings, including your inferred age;
+
+Your usage data such as login activity and location, device and IP address information;
+
+Any identity or verification information you provide;
+
+Your prompts, uploaded files, conversation history, saved memories and custom instructions (which may include sensitive information); and
+
+Your payment and transaction information.
+
+## 原文链接
+
+[Read original](https://openai.com/policies/au-privacy-information)

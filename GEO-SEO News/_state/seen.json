@@ -2328,6 +2328,14 @@
       "title": "Research acceleration: The jagged frontier",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier"
     },
+    "openai-news:a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-11/Introducing GPT‑6.3 Astra.md",
+      "published": "2026-12-11T19:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
     "openai-news:a0e0fec2c2b5f568672ddffd97e5dbcc17df031b": {
       "first_seen": "2026-10-14T23:59:16.528335+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-10-14/Amp puts AI agents to work beyond code with OpenAI models.md",
@@ -3104,6 +3112,14 @@
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
     },
+    "openai-news:e9e709dd7903baffc97296bfc97292ec790ab5e7": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-11/How Mozilla used GPT-6 Cyber to find 146 Firefox bugs.md",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
     "openai-news:eb7708c5f537ab79bfe683ac06695862c6627f7a": {
       "first_seen": "2026-10-27T00:38:14.123295+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-10-26/How Fanatics and OpenAI streamline the fan experience.md",
@@ -3439,6 +3455,14 @@
       "source": "Search Engine Journal",
       "title": "Google’s Mueller: Fix Conflicting Metadata, Don’t Test It via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/googles-mueller-fix-conflicting-metadata-dont-test-it/584055/"
+    },
+    "search-engine-journal:031f4a5f8392b38c0e039c759b013cfcb179695d": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-11/Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker.md",
+      "published": "2026-12-11T13:00:51+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Business Profile Vs. ChatGPT Business Hub – Ratings, Access & Reporting Compared via @sejournal, @lorenbaker",
+      "url": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/"
     },
     "search-engine-journal:031f941eb0e2510a76197016c09a0a331aac24f7": {
       "first_seen": "2026-11-18T02:58:54.779587+00:00",
@@ -5144,6 +5168,14 @@
       "title": "How To Audit Publisher Websites In 2026",
       "url": "https://www.searchenginejournal.com/how-to-audit-publisher-websites-in-2026/586349/"
     },
+    "search-engine-journal:47cece3b95ca0c679abef33882585e2a65067e1d": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-11/YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe.md",
+      "published": "2026-12-11T18:00:06+00:00",
+      "source": "Search Engine Journal",
+      "title": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/"
+    },
     "search-engine-journal:485eb07de89403b36d6df196b1acecd841041f78": {
       "first_seen": "2026-11-12T02:20:23.221991+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-11/Visibility Gets You On The List, Evidence Helps You Stay There via @sejournal, @billhunt.md",
@@ -6528,6 +6560,14 @@
       "title": "The Lead Gen Smart Bidding Spectrum: How To Balance Data Density And Lead Quality",
       "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/"
     },
+    "search-engine-journal:836aad0f06af18bd3581dc504612cae9ac441165": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-11/45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-11T15:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/"
+    },
     "search-engine-journal:83fe46fb519f5cdb45059f3d833b40358ec9fb8a": {
       "first_seen": "2026-08-11T22:10:16.282913+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-11/The Metric Most SEOs Are Still Not Measuring In The Age Of AI via @sejournal, @SequinsNsearch.md",
@@ -6751,6 +6791,14 @@
       "source": "Search Engine Journal",
       "title": "Google Lost Its Scraping Case – Now You Have To Pick A Side On The Open Web via @sejournal, @slobodanmanic",
       "url": "https://www.searchenginejournal.com/google-lost-its-scraping-case-now-you-have-to-pick-a-side-on-the-open-web/583066/"
+    },
+    "search-engine-journal:8cde32376aac3734c0310ba28e8d908eab651826": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-11/Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson.md",
+      "published": "2026-12-11T21:08:29+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Expands UCP Checkout To YouTube Ads And More Platforms via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-expands-ucp-checkout-youtube-ads-ecommerce-platforms/601252/"
     },
     "search-engine-journal:8d54fca7879185bf508054bbb8777b0f39d7b744": {
       "first_seen": "2026-11-14T01:31:15.977411+00:00",
@@ -8664,6 +8712,14 @@
       "title": "Rank Data Problems, PageSpeed Scores & AI Training Opt-Out – SEO Pulse via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/seo-pulse-rank-data-problems-pagespeed-scores-ai-training-opt-out/596104/"
     },
+    "search-engine-journal:dced0936f3b5e5f00f6f0dd10130d3a7bd2426bc": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-11/Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026.md",
+      "published": "2026-12-11T20:00:51+00:00",
+      "source": "Search Engine Journal",
+      "title": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/"
+    },
     "search-engine-journal:dd04dd2079f550d3843562f2d9a23e63fca1f0bd": {
       "first_seen": "2026-10-10T01:03:05.963699+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-09/AI Overviews Have Spread To Most Big-Brand Searches via @sejournal, @MattGSouthern.md",
@@ -9968,6 +10024,14 @@
       "title": "How to use AI tools for competitor analysis in 2026",
       "url": "https://www.semrush.com/blog/ai-tools-for-competitor-analysis/"
     },
+    "semrush-blog:9f9168c845a63fad66bec7fcf3e040f62fd94ae1": {
+      "first_seen": "2026-12-12T11:17:18.293813+00:00",
+      "path": "GEO-SEO News/Semrush Blog/2026-12-11/Google Search Console API adds AI performance data.md",
+      "published": "2026-12-11T15:10:00+00:00",
+      "source": "Semrush Blog",
+      "title": "Google Search Console API adds AI performance data",
+      "url": "https://www.semrush.com/blog/search-console-api-ai-performance-data/"
+    },
     "semrush-blog:9fe9edd559d9e0678a9c1bb2e164f97c8d20f768": {
       "first_seen": "2026-10-23T00:02:35.809394+00:00",
       "path": "GEO-SEO News/Semrush Blog/2026-10-22/SEO at scale How to manage SEO on a large website.md",
@@ -10297,6 +10361,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-11T10:58:36.393440+00:00",
+  "last_run_at": "2026-12-12T11:17:18.293813+00:00",
   "version": 1
 }

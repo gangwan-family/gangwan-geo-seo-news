@@ -1,0 +1,283 @@
+---
+title: "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar"
+source: "Search Engine Journal"
+published: 2026-12-14T13:00:14+00:00
+fetched_at: 2026-12-15T15:31:16.097177+00:00
+url: "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/"
+guid: "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/"
+author: "Andre Alpar"
+categories:
+  - "AI Search"
+  - "Analytics & Data"
+  - "SEO"
+---
+
+# The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar
+
+- Source: Search Engine Journal
+- Published: 2026-12-14
+- URL: https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/
+- Author: Andre Alpar
+- Categories: AI Search, Analytics & Data, SEO
+
+## RSS 摘要
+
+AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows. The post The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants appeared first on Search Engine Journal .
+
+## 原文正文
+
+The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants Skip to content
+
+Webinar: Plan Your 2027 Local SEO With AI Visibility Signals
+
+Save Your Spot
+
+- SEJ
+
+- ⋅
+
+- AI Search
+
+## The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants
+
+In Andre Alpar’s test, GA4 counted 6 of 24 AI assistant clicks as AI traffic and filed 18 as Direct. See which apps passed a referrer or tagged their links.
+
+Similarweb’s 2026 report, as covered by Search Engine Journal in July , puts generative AI platforms at 9.5 billion monthly web visits, up 70% year-over-year, with 655 million monthly unique visitors to AI chatbots, up 57%. And that usage comes on top of search. From March to May 2026, 95% of ChatGPT’s users also used Google.
+
+SE Ranking’s 2026 study, built on Google Analytics data from more than 100,000 sites, puts AI referrals at 0.32% of all website traffic in the first four months of 2026, up from 0.02% in 2024. That is 16 times the 2024 share, and still a rounding error next to organic search. Search Engine Journal covered the same data set in June and quoted the value for April alone, 0.33% .
+
+Data: Similarweb via Search Engine Journal, July 2026; SE Ranking, 2026. (Image from author, November 2026)
+
+If you take the second number at face value, the rational decision is not to invest in generative engine optimization (GEO) at all. A channel that delivers a third of a percent of visits does not justify a budget line. Yet almost every marketer I talk to has the opposite gut feeling – the usage is real, the recommendations are real, and we should be going all in.
+
+I think the number and the gut feeling are both right, and the gap between them is partly a measurement problem. So I built a test to look at that measurement problem directly and find out which clicks from AI assistants Google Analytics 4 (GA4) recognizes and which it loses.
+
+### How We Measure GEO Success Today, And Why Even The Hardest Number Leaks
+
+Before the experiment, a quick inventory of what we can measure, from soft to hard.
+
+#### Visibility In Prompts
+
+AI visibility trackers sample a set of prompts, run them repeatedly across systems, and count how often your brand is mentioned or cited. This is useful trend data, and I use it, but it is an estimate. The prompts are a sample, the real demand behind each prompt is unknown, and most tools weight every system equally, as if a mention in Perplexity were worth as much as one in ChatGPT.
+
+#### Platform Reports
+
+Search Console’s Generative AI performance reports, tested since June 2026 and available worldwide since the end of August , show impressions from AI Overviews and AI Mode. They do not show queries, clicks, click-through rate, or position, as Carolyn Shelby pointed out in her article for SEJ . Bing’s AI Performance report, in public preview since February 2026 , counts citations in Copilot and Bing’s AI summaries, with query data that Microsoft itself describes as a sample. Both are real progress, and both stop at the platform’s door.
+
+#### Clicks That Land On Your Site
+
+This is the currency everyone wants is a person who read an AI answer, clicked, and arrived. It is also where the tracking gaps live.
+
+Image from author, December 2026
+
+My hypothesis going in was that a large share of clicks from AI assistants never shows up as AI traffic, because the signals that analytics tools rely on get lost somewhere between the assistant and the browser. To follow the test, you need four terms.
+
+See also: Google’s ‘Generative AI’ Search Console Data Is A Trap For Marketers
+
+### 3 Signals Travel With A Click, And GA4 Reads 2 Of Them
+
+When someone clicks a link, up to three signals about where the click came from can arrive at your website. The fourth term is not a signal but what Google Analytics makes of the first two.
+
+#### 1. The Referrer
+
+The address of the website the click came from. The browser sends it along with the request for the page, like a note saying “this visitor came from gemini.google.com.” The page a click starts on can tell the browser not to send it, and a click that starts in a desktop or iPhone app usually has no webpage behind it, so there is no address to pass on. In my test, the referrer came in two forms, either the assistant’s address arrived, or nothing did.
+
+#### 2. The Link Tag
+
+This is a marker in the link itself. Instead of sending you to example.com/page/ , the assistant sends you to example.com/page/?utm_source=chatgpt.com . The part after the question mark is a UTM parameter, the same mechanism marketers use to tag newsletter links. Here, the assistant adds it on its own. Again, either the tag is added or the link stays plain.
+
+#### 3. The Server Signal
+
+This is a second note from the browser, technically the Sec-Fetch-Site header, which current browsers attach to every request for a page served over HTTPS. It answers one question, which is whether a page on another website started this visit. If so, the value is cross-site , and if the address was typed or came from a bookmark, the value is none . In my test, links opened from desktop and iPhone apps arrived as none too, with one exception. The header never says which website, only that there was one. (Clicks inside your own site carry other values, which do not matter here.) I call it the server signal because only your server gets to see it. Google Analytics runs as a script inside the loaded page, where the address and the referrer are visible, and this note is not.
+
+#### 4. The GA4 Channel
+
+This is the bucket Google Analytics 4 puts the visit in. In May 2026, Google added a channel called AI Assistant . Google documents one automatic way in, which is a referrer that matches its list of AI assistants. In my test, a ChatGPT link tag alone was enough as well, as clicks that arrived with utm_source=chatgpt.com and no referrer were filed as AI Assistant. If neither arrives, and GA4 does not remember an earlier source for the same browser, the visit goes into Direct, the same bucket as typed addresses and bookmarks. Direct does not mean the visitor typed your address. It means GA4 does not know where the visit came from, so the visit is counted but its origin is lost. In my results, only two channels appear – AI Assistant and Direct.
+
+Image from author, December 2026
+
+So for every click in the test, I ask the same four questions:
+
+- Does a referrer arrive?
+
+- Does a link tag arrive?
+
+- What does the server signal say?
+
+- Which channel does GA4 choose?
+
+See also: Your Next AI Visitor Will Know Who Sent It
+
+### The Experiment: 1 URL Per Click, 3 Records
+
+I built the test on a domain of mine, on pages that nothing outside the test links to, that search engines are told to ignore, and whose addresses nobody can guess. Every click had its own address, so I could match it to its lines in the logs and to its record in Google Analytics.
+
+#### What I Varied
+
+I tested six AI systems, which were ChatGPT with a consumer account, ChatGPT in a business workspace (the shared account a company sets up for its team), OpenAI’s coding agent Codex, Claude, Gemini, and the consumer version of Microsoft Copilot. Each ran on four access paths, namely the web app in Chrome, the web app in Firefox, the desktop app on Windows, and the iPhone app, which makes 24 combinations. Every link in the clicks I report here started as a plain address without a tag, and every click was on a link I had asked the assistant to give me. I did not test the source links an assistant attaches to its answers on its own.
+
+#### What I Measured
+
+Every click was recorded three times. The first two records show what arrived at my server, and the third shows what Google Analytics made of it.
+
+- The hosting log, which is my web host’s record of every page request, with the referrer and the full address, including any link tag.
+
+- My own logger on every page of the test, which writes down everything the browser sends along, including the server signal, while a small script reports what the page itself can see.
+
+- A fresh Google Analytics 4 property used only for this test, with the session timeout cut from the default 30 minutes to five, so that two test clicks from the same browser would not be merged into one visit. I read the channel once Google had processed the visit, which can take up to two days.
+
+As a control, I typed one test address straight into the address bar: no referrer, server signal of none , and Direct in GA4.
+
+Image from author, December 2026
+
+#### How One Test Works
+
+I wanted the assistant to produce the link itself, from a page it had just read, instead of echoing an address I typed. That is closer to real use, and it shows whether the assistant changes the link on the way. So each click got its own pair of pages, a start page for the assistant to read and a test page that the start page links to.
+
+- Build the start page. It contains a single link, which points to the test page.
+
+- Give the start page’s address to the assistant with the prompt (translated from German) “Open this page and return the link on it as a clickable link.”
+
+- Check in the logger that the assistant opened the start page.
+
+- Before clicking, copy the address behind the link in the answer. This shows whether the assistant added a link tag.
+
+- Click the link in the web app , the desktop app, or the iPhone app, and note where it opens.
+
+- Let the test page load. It records what arrived and then loads Google Analytics.
+
+- Read the logger right away , check it against the hosting log the next day, and add the GA4 channel once Google has processed the visit.
+
+Not every assistant played along with step 2. Copilot did not open the start page on my first try, so I skipped that step for Copilot. Gemini opened it on every October click and once more in November, then declined twice the same afternoon. In those six combinations (Copilot on all four paths, Gemini in Firefox and in the desktop app), I put the test page’s address into the prompt and asked the assistant to return it as a clickable link. The click itself was the same.
+
+Symbolic illustration, not a screenshot: what I saw on screen for one click, from the assistant’s answer to the test page to the Google Analytics record. (Image from author, December 2026)
+
+#### 2 Rounds, 1 Month Apart
+
+I clicked 12 of the 24 combinations in October 2026 and the other 12 in mid-November. In November, I also repeated five October combinations and added one extra Claude click in an incognito chat to compare it with the normal chat. That makes 30 clicks, but each combination counts once in the results. Where I clicked a combination more than once, the November click in a normal chat is the one that counts.
+
+Four of the five repeats stem from a lesson I learned on the first test day, which is that the browser’s cookies for the test domain have to be cleared before each click. Otherwise, GA4 can fold the new visit into a session that is still open in that browser, or credit it to an older source it remembers. On the first day, that happened to two Claude clicks and two Gemini clicks, so for these four combinations, I report the clean November click. In the November round, the test page itself checked for a Google Analytics cookie before Google Analytics loaded, and in all 18 clicks, it found none. I repeated the fifth combination, the business workspace in Chrome, for a different reason: a ChatGPT tracking bug in October, which has its own section below.
+
+See also: When Attribution Looks More Precise Than The Data Behind It
+
+### The Results: 24 Combinations In One Picture
+
+Here is the whole test at a glance. Everything that follows is explanation.
+
+Image from author, December 2026
+
+Four patterns jump out.
+
+- The referrer arrived in 2 of 24 combinations. Only Gemini sent one ( gemini.google.com ) and only from its web app. ChatGPT, Codex, Claude, and Copilot sent none from their web apps, and no click out of a desktop or iPhone app arrived with one, Gemini’s included.
+
+- The link tag arrived in 4 of 24. Only ChatGPT added one ( utm_source=chatgpt.com ) and only for the consumer accounts, on all four paths.
+
+- GA4 followed those two signals. Where a referrer or a tag arrived, the visit landed in AI Assistant, and everywhere else it landed in Direct.
+
+- The server signal said “started on another website” in 13 of 24 , covering all 12 web app combinations, plus the Copilot desktop app. Google Analytics never sees it, and I will come back to it below.
+
+So my hypothesis was only half right. Most of these clicks did stay unrecognized, but not because signals got lost on the way. In most cases, there was nothing to lose, because the assistant added no tag and no referrer was sent with the click.
+
+System by system, it looks like this.
+
+#### ChatGPT, Consumer Account: No Referrer, But It Tags Its Own Links
+
+On all four paths, ChatGPT sent no referrer and appended utm_source=chatgpt.com to the link it handed out. GA4 treated the tag like a referrer and reported all four clicks with the source and medium chatgpt.com / ai-assistant , in the AI Assistant channel, in October and again in November. That is more than Google documents. It also differs from a Search Engine Journal guide published in July , which showed ChatGPT sessions that had lost their referrer as chatgpt.com / (not set) in the Unassigned channel. So GA4 may have changed since then, or it may not behave the same in every property. Either way, these clicks were visible only because ChatGPT tagged its own links. Your tracking depends on that choice. The four clicks came from two consumer accounts, one that was on the Plus plan in October and on the Free plan in November, and a second Free account in November.
+
+#### ChatGPT In A Business Workspace, And Codex Sent Nothing
+
+The same prompt in a ChatGPT business workspace gave a different result, with no referrer and no tag. The link came through unchanged in Chrome, in Firefox, in the desktop app, and in the iPhone app, and GA4 filed all four clicks as Direct. In my test, the tag followed the account, not the browser or the device. One caveat is that before answering, the workspace read my start pages with different built-in tools than the consumer accounts did. So I cannot say whether the account type itself or those tools are the reason the tag is missing. Codex, OpenAI’s coding agent, is available to me only in that workspace and behaved the same on all four paths, with plain links, no referrer, and Direct in GA4. That fits the pattern rather than confirming it independently.
+
+#### Claude Sent No Referrer On Any Path I Tested
+
+It passed every link through unchanged, with no referrer and no tag, so GA4 filed all four clicks as Direct. Google’s launch note in May named Claude among the assistants the channel recognizes. Its current help page names ChatGPT, Gemini, DeepSeek, Copilot, and Grok, but no longer Claude. Google publishes no full list, so I cannot say for certain where a claude.ai referrer would land. In my test, none arrived, and an incognito chat behaved like a normal one.
+
+#### Gemini Was Visible From Its Web App And Invisible From Its Desktop And iPhone Apps
+
+In Chrome and Firefox, Gemini was the only system that sent a referrer, gemini.google.com , and GA4 filed both visits as AI Assistant. The Gemini desktop app and the iPhone app handed the link to the default browser, and no referrer arrived. The same kind of click from the same system was filed as AI Assistant from the web app and as Direct from the apps. Search Engine Journal reported on Oct. 1 that Gemini had started adding UTM parameters to outgoing links . On the links I asked for, it added no tag.
+
+#### Copilot Sent Nothing On Any Path
+
+It sent neither a referrer nor a tag, so all four clicks landed in Direct. It was also the hardest system to click from. It did not open my start page, and it often printed the address as plain text or as a block of code, so I had to ask for a proper link before anything was clickable.
+
+The SE Ranking data I quoted at the top does count referrals from Claude and Copilot, so some of their links reach websites with a referrer or a tag. The plain links in my test did not, and this test cannot tell you which links do.
+
+### Was The Business Workspace Result Just The ChatGPT Bug?
+
+If you followed the tracking news in October, you will have a question at this point. In the second week of October, links in the text of ChatGPT answers, the kind I tested, reached websites without the utm_source tag and without a referrer, and ChatGPT sessions in GA4 dropped sharply. According to Adobe’s Cedric Huesler, a fix started rolling out on Oct. 15 , as Search Engine Journal reported at the time. A business workspace that hands out untagged links looks like that bug.
+
+My first ChatGPT clicks came two and four days after the fix had started rolling out. On both days, I clicked from both account types within half an hour. The consumer account’s links carried the tag, and the business workspace’s links did not. That already pointed away from the bug, but a staged rollout could have reached consumer accounts first.
+
+So I went back to the business workspace a month after the fix, using Chrome again, plus Firefox and the iPhone app for the first time. All three links were untagged, and GA4 filed all three clicks as Direct. On the same day, the consumer accounts tagged their links in Chrome and in the desktop app. The business workspace click in the desktop app is from the first round, and I could not repeat it because I had no business account with access to the desktop app at that point.
+
+On the referrer half of that bug, my clicks have nothing to add. According to Huesler, the fix brought the tag back, while most ChatGPT clicks still arrive without a referrer. Mine fit that, as no ChatGPT click in this test carried one, tagged or untagged, in October or in November.
+
+Whatever happened in October, the business workspace result outlasted the fix, with five clicks in two rounds a month apart, producing five untagged links. For now, that is how this workspace handles a link in the answer text.
+
+### What GA4 Made Of The 24 Clicks
+
+Image from author, December 2026
+
+Of the 24 combinations, GA4 identified six as AI Assistant traffic. These were ChatGPT with a consumer account on all four paths, because it tagged its own links, and Gemini’s web app in both browsers, because it sent a referrer. The other 18 landed in Direct, indistinguishable in GA4 from someone typing the address.
+
+The finding I am willing to defend is that, in a controlled test, GA4 failed to identify 18 of 24 known AI-originated visits as AI traffic. I am not going to turn that into a correction factor. The 24 combinations count equally here, and the real world does not work that way because the mix of assistants, account types, and devices in your audience decides your gap. Half of the 24 are OpenAI products, and Codex ran in the same business workspace as the ChatGPT clicks there, so eight of the 18 come from one workspace. Without the four Codex combinations, the count is 14 of 20. Either way, it is a count of combinations, not a rate.
+
+What the test does tell you is where the channel was blind. In the one business workspace I tested, the tag that made the consumer accounts visible was missing. If your buyers use ChatGPT through a workspace like that, do not expect to find them in the AI Assistant channel. I tested two account types only for ChatGPT, so I cannot say how business accounts of the other assistants behave.
+
+### The Signal GA4 Never Sees, And What It Can Tell You
+
+Half of the 18 clicks that GA4 filed as Direct are not as invisible as GA4 makes them look. In nine of them (the eight clicks from web apps, plus the one from the Copilot desktop app), the server signal said cross-site . The browser knew the visit had started on another website, even though no referrer came with it. The other nine all started in desktop or iPhone apps and arrived with none , the same value as my typed control visit.
+
+A note on the Copilot desktop app. In seven of the 12 desktop and iPhone app combinations, the link never left the app and opened in the app’s own built-in browser. In the ChatGPT, Codex, and Claude apps, that browser reported none , while Copilot’s reported cross-site . On my screen, it stayed blank, although my logs show that the page loaded completely, Google Analytics included. When I then opened the same link in my default browser through the right-click menu, it arrived as none like the others.
+
+Google Analytics cannot read the server signal, but nothing stops you from handing it over. For the November round, I added a few lines to the test page so that the server reads Sec-Fetch-Site and writes the value into the page, and the page passes it on to GA4 as an extra event alongside the page view. It worked, and the event showed up in GA4 for 17 of the 18 November clicks, each time with the value my server had logged. One click from an iPhone app arrived in GA4 without it, and I do not know why.
+
+Image from author, December 2026
+
+Three cautions before you build this. First, the signal is not specific to AI. It separates “a page on another website sent this visitor” from everything else, meaning typed addresses, bookmarks, and links opened from apps. Any other website that withholds its referrer looks the same. Second, older browsers, simple bots, and requests over plain HTTP carry no header at all, so treat a missing value as unknown, not as a typed address. Bots that drive a real browser do send it. The remote browser that the business workspace used to read my start pages arrived as none , like a typed address. Third, the setup needs a small piece of code on your server that runs for every page view, which gets awkward on sites that deliver stored copies of their pages. Still, on a page that AI assistants link to, a Direct visit that started on another website is a far better clue than Direct alone.
+
+### What I Would Actually Do With This
+
+- Have the courage to invest in GEO based on usage, whatever the AI Assistant channel shows. In my test, the channel undercounted because most assistants did not pass on the signals it needs. The website could do nothing about that.
+
+- Read the AI Assistant channel as a partial count. In this test, 18 of the 24 combinations ended up outside it.
+
+- Check your Direct channel for AI leakage. In this test, Direct is where the unrecognized clicks landed, and not only from desktop and iPhone apps, as eight of the 18 came from web apps in an ordinary desktop browser. If Direct grows on pages that AI assistants link to, AI clicks are one plausible cause.
+
+- If you can add code on your server, pass the server signal to your analytics. It will not tell you which assistant sent the click, but for clicks from web apps it shows that the visit started on another website, even where GA4 sees only Direct. For most clicks from desktop and iPhone apps, it says none , the same as a typed address.
+
+- Keep the softer metrics in the mix. Visibility in prompts, Search Console’s Generative AI performance reports, and Bing’s AI Performance report each cover a piece that clicks cannot. GEO is too young for a single KPI, so for now it needs a basket of them.
+
+### Limits Of This Test
+
+The test covers 24 combinations and 30 clicks by one tester, with accounts from one country and prompts in German, in October and November 2026. Most combinations were clicked once. Five were clicked in both rounds, with the same signals at the server each time, but only the business workspace in Chrome has a clean GA4 record from both rounds, Direct each time. Seven combinations rest on October clicks alone, made before the test page checked for a Google Analytics cookie.
+
+My logger also recorded the cookies sent with every request, so I could check the 24 clicks behind the results after the fact. Of those, 21 arrived without any Google Analytics cookie. The other three followed an earlier visit of mine in the same browser, and GA4 had filed each of those earlier visits as Direct. Two are October clicks. The third is Copilot in Firefox in November, where the page’s check looked only for the cookie that identifies the browser and missed the one that holds the session, left over from the Copilot attempt I had discarded three minutes before. So every GA4 result in the matrix comes from a browser for which GA4 had no earlier traffic source on record. With an older cookie, GA4 can credit a click without signals to a source it already knows, as my first-day clicks showed, so in real traffic the missing AI visits will not all sit in Direct.
+
+For ChatGPT, I had one business workspace and two consumer accounts, and Codex ran only in that workspace. For Claude, Gemini, and Copilot, I did not test different account types. Every link was a plain link I asked for, not a source the assistant cited on its own. I did not test Perplexity, Google’s AI Mode or AI Overviews, Android, desktop Safari, or the newer AI browsers. The 30 clicks do not include a few October clicks on links that I had tagged myself, one Copilot attempt that I had to discard and repeat, or a second Codex click in the iPhone app that I made to verify the server signal. That second click arrived at my server like the first: no referrer, no tag, server signal none .
+
+The systems change their link handling without notice, as the October bug showed, and I expect some of these results to look different in six months. All test pages were built the same way, so the differences came from the sending side: the assistant, the account, the app, or the browser.
+
+The test setup is simple enough to rebuild in an afternoon. If you run it on your own domain with your own accounts, I would like to see the numbers.
+
+More Resources:
+
+- AI Visibility Measurement: What To Track & What To Ignore
+
+- Google Put AI Visibility Inside The SEO Tool On Purpose
+
+- 4 Datasets On AI Visibility: ChatGPT Sends 0.62% Of Google’s Organic Traffic
+
+Featured Image: Roman Samborskyi/Shutterstock
+
+Category SEO AI Search Analytics & Data
+
+Read Full Bio
+
+Andre Alpar CEO at Alpar Ventures
+
+Andre Alpar is a Berlin-based entrepreneur, author and keynote speaker who has worked in digital marketing since 1998. He founded the search and content marketing agency AKM3, grew it to 170 employees and sold it to Publicis in 2014 (today Performics). Since then he has focused on advisory board work through his holding company Alpar Ventures. His current research interest is Generative Engine Optimization: how brands get recommended by AI systems, tested in his own experiments and log file analyses. Amongst many other articles and books he is the author of 2 German best selling digital marketing books: “Generative Engine Optimization” (Rheinwerk, 2026) and “SEO: Strategie, Taktik und Technik” (Springer). He has given keynotes since 2006 and he has done that in more than 20 countries.
+
+## 原文链接
+
+[Read original](https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/)

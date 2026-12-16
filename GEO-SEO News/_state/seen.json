@@ -176,6 +176,14 @@
       "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
       "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
     },
+    "google-ai-blog:4655025a191864706d314a965b9610e9aa1a8ff1": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-15/How Gemini 4 is helping scientists accelerate their research.md",
+      "published": "2026-12-15T17:30:00+00:00",
+      "source": "Google AI Blog",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
     "google-ai-blog:4a94e64db0fdd119f9dd1abbae7ddcfc6351311e": {
       "first_seen": "2026-07-21T03:32:10.214983+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-07-14/Celebrating 25 years of visual search innovation.md",
@@ -503,6 +511,14 @@
       "source": "Google AI Blog",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    "google-ai-blog:cfa097ca476c487407429c81070827cd3e256aa9": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-15/A more helpful creative agent in Google Flow.md",
+      "published": "2026-12-15T18:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     },
     "google-ai-blog:d6611e3edd57f2233ff9b0739b24564b48258159": {
       "first_seen": "2026-12-11T10:58:36.393440+00:00",
@@ -1216,6 +1232,14 @@
       "title": "Path to Astra: critical capabilities and frontier safeguards",
       "url": "https://openai.com/index/path-to-astra"
     },
+    "openai-news:3234257a61f6ade9537f02e07bc2c8cece293070": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-15/The judgement bubble.md",
+      "published": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble"
+    },
     "openai-news:32a73805d6620782ffb51bddebbe1f1725c76d56": {
       "first_seen": "2026-12-09T05:57:48.668904+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-12-08/Scaling a coordinated response to critical vulnerabilities.md",
@@ -1359,6 +1383,14 @@
       "source": "OpenAI News",
       "title": "People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    "openai-news:4474ad40f1555cd46d463ce5cf5e86f73deb8f60": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-15/Dynamic Weird Machine Programming.md",
+      "published": "2026-12-15T18:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     "openai-news:44f61163770f758b1f0f7a7a6d001be1ca835622": {
       "first_seen": "2026-09-01T00:41:30.291545+00:00",
@@ -2647,6 +2679,14 @@
       "source": "OpenAI News",
       "title": "Advancing responsible AI across Europe",
       "url": "https://openai.com/index/advancing-responsible-ai-across-europe"
+    },
+    "openai-news:b998739adf02806ac2449f65d3e61013f36ff7e1": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-15/How Meesho lets AI clear low-risk pull requests.md",
+      "published": "2026-12-15T08:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     "openai-news:ba6fa07d677a822106bce5984f77463673ff3072": {
       "first_seen": "2026-10-23T00:02:35.809394+00:00",
@@ -5384,6 +5424,14 @@
       "title": "How To Win More Citations In AI Answers, Live With Ahrefs’ Constance Tan via @sejournal, @hethr_campbell",
       "url": "https://www.searchenginejournal.com/most-teams-can-measure-ai-visibility-few-can-move-it/588219/"
     },
+    "search-engine-journal:4be227ccac8c5d6d3b5fa5c60f0546fc99f50436": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-16T01:40:40+00:00",
+      "source": "Search Engine Journal",
+      "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/"
+    },
     "search-engine-journal:4c426e72f54c5161cedc60883150c1a967272abb": {
       "first_seen": "2026-08-20T21:50:44.537440+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-20/Microsoft Ads Is Removing Max CPC From New Campaigns via @sejournal, @brookeosmundson.md",
@@ -7712,6 +7760,14 @@
       "title": "Research Shows Google AI Mode Sends Less Clicks & Is A Poor User Experience via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/research-shows-google-ai-mode-sends-less-clicks-is-a-poor-user-experience/590221/"
     },
+    "search-engine-journal:abeabf04a3b369e607611fae9c70982156713b37": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-15/Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-15T19:14:43+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Ads Adds AI Max Filters & A Final URL Suffix Banner via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/"
+    },
     "search-engine-journal:ac1e29d83821ac7264fa386b28f5a7cf62f3166e": {
       "first_seen": "2026-10-08T01:07:43.184860+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-07/AI Search Is Changing Your Website’s Job, Here’s How To Adapt via @sejournal, @lorenbaker.md",
@@ -8920,6 +8976,14 @@
       "title": "How To Structure A Full-Funnel Ecommerce Account For Q4 via @sejournal, @tonyadam",
       "url": "https://www.searchenginejournal.com/how-to-structure-a-full-funnel-ecommerce-account-for-q4/589145/"
     },
+    "search-engine-journal:ddb7d062b991fc24b5bb021bd01683c25ea3d684": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-15/Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-15T18:20:04+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/"
+    },
     "search-engine-journal:dde35d167ee3c1505c572066f0c75c19ff11eafb": {
       "first_seen": "2026-07-25T22:26:25.373734+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-25/Charging AI Bots Decides Which Agents Can Still Cite You via @sejournal, @slobodanmanic.md",
@@ -9575,6 +9639,14 @@
       "source": "Search Engine Journal",
       "title": "Google Discovers Unexpected Patterns In AI Image Generation via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-discovers-unexpected-patterns-in-ai-image-generation/596745/"
+    },
+    "search-engine-journal:f7635c3913354a52342d51c761d0d046f0ba5164": {
+      "first_seen": "2026-12-16T09:32:36.122923+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-15/Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic.md",
+      "published": "2026-12-15T18:00:35+00:00",
+      "source": "Search Engine Journal",
+      "title": "Cloudflare Will Tell AI Services Which Pages You Have – On By Default From Jan. 15 via @sejournal, @slobodanmanic",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/"
     },
     "search-engine-journal:f774dea54f31a6ee43798368c5dc0855ec1cff54": {
       "first_seen": "2026-09-15T23:33:47.182666+00:00",
@@ -10593,6 +10665,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-15T15:31:16.097177+00:00",
+  "last_run_at": "2026-12-16T09:32:36.122923+00:00",
   "version": 1
 }

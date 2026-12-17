@@ -184,6 +184,14 @@
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
     },
+    "google-ai-blog:49d14c1f92e54aecdf30b10d91b6541e376341a1": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-16/Advancing frontier cyber defense with Gemini Titanium.md",
+      "published": "2026-12-16T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
     "google-ai-blog:4a94e64db0fdd119f9dd1abbae7ddcfc6351311e": {
       "first_seen": "2026-07-21T03:32:10.214983+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-07-14/Celebrating 25 years of visual search innovation.md",
@@ -1472,6 +1480,14 @@
       "title": "Our new blog for science",
       "url": "https://openai.com/index/our-new-blog-for-science"
     },
+    "openai-news:4c652b41984807633156091d8f202908f3fa08a0": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-16/How Brex is testing Daybreak to speed up security reviews.md",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    },
     "openai-news:4d4e7920d8a762a2dc722c2d13aa26b7d8884024": {
       "first_seen": "2026-09-10T23:17:04.219816+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-09-10/Now everyone can put data to work.md",
@@ -2695,6 +2711,14 @@
       "source": "OpenAI News",
       "title": "Uber brings ChatGPT Work to all employees with OpenAI",
       "url": "https://openai.com/index/uber-chatgpt-work-rollout"
+    },
+    "openai-news:bab42aca1526c7ebd8098471e4cc5349a87c157e": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-16/How Deutsche Telekom turns conversation into connection.md",
+      "published": "2026-12-16T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     "openai-news:bbd4d7a8dcb56d48e76541549cb619da6bd2a663": {
       "first_seen": "2026-11-04T01:31:25.865426+00:00",
@@ -5672,6 +5696,14 @@
       "title": "Wikipedia, Podcasts & Reddit Now Drive AI Citations, Ask Your PR Team How They Did It via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/wikipedia-podcasts-reddit-now-drive-ai-citations-ask-your-pr-team-how-they-did-it/590994/"
     },
+    "search-engine-journal:56271803ea1420752f77d0f0e555a9728529c399": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Alchemer Launches Iris, an AI-Native Customer Feedback Platform.md",
+      "published": "2026-12-16T20:31:40+00:00",
+      "source": "Search Engine Journal",
+      "title": "Alchemer Launches Iris, an AI-Native Customer Feedback Platform",
+      "url": "https://www.searchenginejournal.com/alchemer-launches-iris-an-ai-native-customer-experience-platform-spn/601599/"
+    },
     "search-engine-journal:566c48701261e61106f7890c9444956b233f370a": {
       "first_seen": "2026-07-29T22:28:19.968691+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-29/European Search Strategy Goes Beyond Google & Bing via @sejournal, @motokohunt.md",
@@ -6184,6 +6216,14 @@
       "title": "Google Explains How To Use HTML Sitemaps For SEO via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/google-explains-how-to-use-html-sitemaps-for-seo/592508/"
     },
+    "search-engine-journal:6c73098ba560b6a605bcbf12f6ae4ae8b46aecf8": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-16T23:20:13+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Announces January Core Update With December’s Still Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/"
+    },
     "search-engine-journal:6c99a155edb103cfe54ac91888348c3a717a5c0f": {
       "first_seen": "2026-11-11T01:20:18.889909+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-10/Good Vs. Bad pSEO Learnings From A Decade Of Building Scalable Content Engines via @sejournal, @_nitman.md",
@@ -6311,6 +6351,14 @@
       "source": "Search Engine Journal",
       "title": "Branded Query Data Is Now In The Google Search Console API via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-branded-multimodal-search-console-api/597693/"
+    },
+    "search-engine-journal:726f1ed9f3fc8450eb25b360d8d9674284966568": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth.md",
+      "published": "2026-12-16T20:00:37+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Ads Accounts Can Be Over-Optimized – 4 Signs Efficiency Is Costing You Growth",
+      "url": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/"
     },
     "search-engine-journal:72d44803de44db4f3a45bc14caa369a45c70ddb6": {
       "first_seen": "2026-10-09T01:17:51.840578+00:00",
@@ -6551,6 +6599,14 @@
       "source": "Search Engine Journal",
       "title": "AI Search Cites Reddit: 5 Proven Plays To Boost Multi-Location Visibility via @sejournal, @lorenbaker",
       "url": "https://www.searchenginejournal.com/ai-search-cites-reddit-5-proven-plays-to-boost-multi-location-visibility-recap/582568/"
+    },
+    "search-engine-journal:7c8a20b29b1fcfd77e64338a343a94984039b817": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-16T16:53:11+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s December Core Update Rolling Out. It Started On Dec. 2 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/"
     },
     "search-engine-journal:7cf1906831acd67619b41a8d3be592b56b57641d": {
       "first_seen": "2026-11-03T02:58:27.658115+00:00",
@@ -7247,6 +7303,14 @@
       "source": "Search Engine Journal",
       "title": "Gemini In Chrome Skills Add Reference Files And Automatic Use via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/"
+    },
+    "search-engine-journal:96a89396ff4bc89b101a681de3072b68f3bb6723": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Integrated Marketing Starts With One Market Story – Most Teams Skip It.md",
+      "published": "2026-12-16T18:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Integrated Marketing Starts With One Market Story – Most Teams Skip It",
+      "url": "https://www.searchenginejournal.com/integrated-marketing-starts-with-one-market-story-most-teams-skip-it/597441/"
     },
     "search-engine-journal:96b66805dca82c149d49b44fbe04e702f7544bed": {
       "first_seen": "2026-10-02T00:57:52.800074+00:00",
@@ -8624,6 +8688,14 @@
       "title": "Google Ads Gives You More Channel Control – But Not As Much As You Think via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/google-ads-gives-you-more-channel-control-but-not-as-much-as-you-think/596266/"
     },
+    "search-engine-journal:cf891a3e3508bc922fecfccfff488d5977325456": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson.md",
+      "published": "2026-12-16T23:50:38+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Ads Rolls Out New Search Insights Report via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/google-ads-rolls-out-new-search-insights-report/601886/"
+    },
     "search-engine-journal:cffacb4ae3c8d93109574153fce86ef88aee6ed1": {
       "first_seen": "2026-10-02T00:57:52.800074+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-01/Judge Acknowledges Publisher Harm But Dismisses Google Antitrust Claims via @sejournal, @martinibuster.md",
@@ -8984,6 +9056,14 @@
       "title": "Google Will Turn On Image Fixes In Merchant Center Accounts via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-merchant-center-automatic-image-improvements/601677/"
     },
+    "search-engine-journal:ddbab6002f486452d48cc11ca9f4e67059e71c63": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-16T14:00:45+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/"
+    },
     "search-engine-journal:dde35d167ee3c1505c572066f0c75c19ff11eafb": {
       "first_seen": "2026-07-25T22:26:25.373734+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-25/Charging AI Bots Decides Which Agents Can Still Cite You via @sejournal, @slobodanmanic.md",
@@ -8999,6 +9079,14 @@
       "source": "Search Engine Journal",
       "title": "How Do I Keep Control As Platforms Automate My Account? – Ask A PPC via @sejournal, @navahf",
       "url": "https://www.searchenginejournal.com/ask-a-ppc-how-do-i-keep-control-as-platforms-automate-my-account/587340/"
+    },
+    "search-engine-journal:df2f07d47e7972b3d9b4d8019eabe16af5f833d0": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam.md",
+      "published": "2026-12-16T13:00:16+00:00",
+      "source": "Search Engine Journal",
+      "title": "Don’t Turn Off Paid Media On Dec. 26 – A Q5 Playbook For Post-Holiday Sales via @sejournal, @tonyadam",
+      "url": "https://www.searchenginejournal.com/dont-turn-off-paid-media-on-dec-26-a-q5-playbook-for-post-holiday-sales/601300/"
     },
     "search-engine-journal:df3ea012284d6c349b4031492a490779565aecfa": {
       "first_seen": "2026-12-08T07:10:46.792436+00:00",
@@ -9320,6 +9408,14 @@
       "title": "Google Is AI Mode’s No. 2 Cited Domain, Data Shows via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-is-ai-modes-no-2-cited-domain-data-shows/582941/"
     },
+    "search-engine-journal:e9c2d0dbc1bff5370bc35e359adbc97398d75237": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-17/Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-17T01:36:10+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Rank Trackers Hit A Sign-In Wall After 30 Results via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/"
+    },
     "search-engine-journal:ea7f9c5c894709445d59de950ec9d811bb3ba721": {
       "first_seen": "2026-09-16T23:41:51.317632+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-09-16/How To Detect Affiliate Brand Bidding And Hidden Revenue Leakage.md",
@@ -9592,6 +9688,14 @@
       "title": "ChatGPT Ads Is Replacing Max Bid & Max CPC With Cost Targets via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/chatgpt-ads-is-replacing-max-bid-max-cpc-with-cost-targets/596491/"
     },
+    "search-engine-journal:f449cac91e1fc8cd5ad4ef6fa8a3b35e0c2785fe": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-16T16:03:28+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/"
+    },
     "search-engine-journal:f47c60491e11f957042d925090381063ec4208d8": {
       "first_seen": "2026-10-15T23:43:55.433657+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-15/96.8% Chance Of A Panda-Style Update Within A Month According To Prediction Model Signals via @sejournal, @TaylorDanRW.md",
@@ -9712,6 +9816,14 @@
       "title": "Google Discover Test Adds Topic Overviews, Starting With Videos via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-discover-test-adds-topic-overviews-starting-with-videos/589963/"
     },
+    "search-engine-journal:fa98f8751ec07dfd2d1f9417c2dc8032213e06af": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/AI SEO Tip Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster.md",
+      "published": "2026-12-16T13:16:20+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/"
+    },
     "search-engine-journal:fab9419378722d9920413dd8f8b877a37b45b324": {
       "first_seen": "2026-11-10T03:40:11.079103+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-09/Ziff Davis Says Organic Google Referrals Fell About 37% via @sejournal, @MattGSouthern.md",
@@ -9831,6 +9943,14 @@
       "source": "Search Engine Journal",
       "title": "Court Filing Quotes OpenAI Engineer: Users “Won’t Click” Links via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/openai-engineer-users-wont-click-links-court-filing/591303/"
+    },
+    "search-engine-journal:fe4bd949b11e81f10226c79efec656d40be1fca8": {
+      "first_seen": "2026-12-17T01:50:47.088908+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-16/Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes.md",
+      "published": "2026-12-16T16:00:30+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/"
     },
     "search-engine-journal:feea46d36588d64f5525410394e8252d06029677": {
       "first_seen": "2026-10-30T01:11:20.462555+00:00",
@@ -10665,6 +10785,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-16T09:32:36.122923+00:00",
+  "last_run_at": "2026-12-17T01:50:47.088908+00:00",
   "version": 1
 }

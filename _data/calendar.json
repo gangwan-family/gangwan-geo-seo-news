@@ -155,16 +155,16 @@
             "day": 16,
             "in_month": true,
             "has_posts": true,
-            "count": 1,
+            "count": 15,
             "url": "/date/2026-12-16/"
           },
           {
             "date": "2026-12-17",
             "day": 17,
             "in_month": true,
-            "has_posts": false,
-            "count": 0,
-            "url": ""
+            "has_posts": true,
+            "count": 1,
+            "url": "/date/2026-12-17/"
           },
           {
             "date": "2026-12-18",
@@ -310,11 +310,22 @@
       ],
       "days": [
         {
+          "date": "2026-12-17",
+          "day": 17,
+          "count": 1,
+          "url": "/date/2026-12-17/",
+          "sources": [
+            "Search Engine Journal"
+          ]
+        },
+        {
           "date": "2026-12-16",
           "day": 16,
-          "count": 1,
+          "count": 15,
           "url": "/date/2026-12-16/",
           "sources": [
+            "Google AI Blog",
+            "OpenAI News",
             "Search Engine Journal"
           ]
         },

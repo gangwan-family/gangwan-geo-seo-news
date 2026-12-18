@@ -256,6 +256,14 @@
       "title": "The latest AI news we announced in August 2026",
       "url": "https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/"
     },
+    "google-ai-blog:68b223ca4c39b4c897ba36108e41a713fcdfc226": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-17/Introducing EmbeddingGemma for Biomedicine.md",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
     "google-ai-blog:6beea8712156a3d5030c8711625f33305fd8e84e": {
       "first_seen": "2026-12-09T05:57:48.668904+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-12-08/Create and edit images in Search with Nano Banana 3, our best image model yet.md",
@@ -320,6 +328,14 @@
       "title": "Experience the art and legacy of Dr. Esther Mahlangu",
       "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/"
     },
+    "google-ai-blog:839530fbda4853bd84fa737a7bc82163bf430945": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-17/Try the new Google Finance app on iOS for real-time market data and instant insights.md",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
     "google-ai-blog:8a86c97089bb6492a0d56ae3b57839b4eba255f2": {
       "first_seen": "2026-09-23T23:48:48.617752+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-09-23/Google Beam expands with new regions, partners, and customers.md",
@@ -359,6 +375,14 @@
       "source": "Google AI Blog",
       "title": "Inside our 353,000-person vibe coding course",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026/"
+    },
+    "google-ai-blog:9536f9f14d7960b741f49b5093ef96bba59b21bb": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-17/What artists taught us about creative tools in 2026.md",
+      "published": "2026-12-17T14:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
     },
     "google-ai-blog:97adab01dbf7344a43764710f8e68c35240ed3b8": {
       "first_seen": "2026-11-12T02:20:23.221991+00:00",
@@ -1320,6 +1344,14 @@
       "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
       "url": "https://openai.com/index/the-den-family-social"
     },
+    "openai-news:3bf7f4bcfffbb28843c94a5c4b6af488d1cf3a73": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-17/PerfectTed is making AI everyone’s advantage.md",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
     "openai-news:3c6728c1bfd198791155e7911f8c578086a9a218": {
       "first_seen": "2026-11-25T04:23:37.744508+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-11-24/GPT-6 models demonstrate intrinsic protein-design capabilities.md",
@@ -1935,6 +1967,14 @@
       "source": "OpenAI News",
       "title": "How invideo improves color grading 3x with GPT‑6 Astra",
       "url": "https://openai.com/index/invideo-builds-with-gpt-6-astra"
+    },
+    "openai-news:7379159793efdd5e636919084ef9743f2d8035a1": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-17/Global post-election report.md",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report"
     },
     "openai-news:73fafdf6f45f6a4122d4bc25473c2af16ea942de": {
       "first_seen": "2026-09-23T23:48:48.617752+00:00",
@@ -5112,6 +5152,14 @@
       "title": "YouTube To Test Ask YouTube Inside The Shorts Player via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/youtube-test-ask-youtube-shorts-player/592723/"
     },
+    "search-engine-journal:3d98b65b6cc97e35e1e304f26422bb228cfa0b0b": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-17/What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-17T13:00:13+00:00",
+      "source": "Search Engine Journal",
+      "title": "What To Keep & Drop In AI Search For 2027 – Google, ChatGPT & Agents via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/what-to-keep-drop-in-ai-search-for-2027-google-chatgpt-agents/601602/"
+    },
     "search-engine-journal:3dae3e6bc2f50c4227ef561bca78994f0e9f3cf1": {
       "first_seen": "2026-09-23T23:48:48.617752+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-09-23/AI Agents Will Game Your SEO Metrics, MIT & Stanford Research Points To The Risk via @sejournal, @gregjarboe.md",
@@ -6864,6 +6912,14 @@
       "title": "Brands Are Tracking AI Visibility, But Are They Measuring The Right Things? via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/brands-are-tracking-ai-visibility-but-are-they-measuring-the-right-things/587888/"
     },
+    "search-engine-journal:884bb41dc7d8fed25e916074f42c789643762892": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-17/How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader.md",
+      "published": "2026-12-17T18:00:58+00:00",
+      "source": "Search Engine Journal",
+      "title": "How To Handle Temporarily Out-Of-Stock Products Without Losing Visibility via @sejournal, @rollerblader",
+      "url": "https://www.searchenginejournal.com/ask-an-seo-how-to-handle-temporarily-out-of-stock-products-without-losing-visibility/595978/"
+    },
     "search-engine-journal:88688bb492c75f1d961f43948749412eff6f53c5": {
       "first_seen": "2026-08-04T22:33:41.749245+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-04/Google Now Reports AI Search Impressions. Here’s How To Read Them via @sejournal, @cshel.md",
@@ -8567,6 +8623,14 @@
       "source": "Search Engine Journal",
       "title": "Google Search Profiles Now Available At 10,000 Followers via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-search-profiles-10000-followers/589635/"
+    },
+    "search-engine-journal:cbea17a11a01843612b3bfe5b0721de207fdde32": {
+      "first_seen": "2026-12-18T00:50:57.966881+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-17/Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester.md",
+      "published": "2026-12-17T16:00:56+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester",
+      "url": "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/"
     },
     "search-engine-journal:cbec1d4ceb0fcef343ae4c0036bd60e4489b72e8": {
       "first_seen": "2026-08-10T22:04:56.121490+00:00",
@@ -10785,6 +10849,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-17T01:50:47.088908+00:00",
+  "last_run_at": "2026-12-18T00:50:57.966881+00:00",
   "version": 1
 }

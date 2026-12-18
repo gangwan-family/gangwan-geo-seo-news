@@ -1,0 +1,132 @@
+---
+title: "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester"
+source: "Search Engine Journal"
+published: 2026-12-17T16:00:56+00:00
+fetched_at: 2026-12-18T00:50:57.966881+00:00
+url: "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/"
+guid: "https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/"
+author: "Duane Forrester"
+categories:
+  - "AI Search"
+  - "SEO"
+---
+
+# Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t via @sejournal, @DuaneForrester
+
+- Source: Search Engine Journal
+- Published: 2026-12-17
+- URL: https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/
+- Author: Duane Forrester
+- Categories: AI Search, SEO
+
+## RSS 摘要
+
+Google now counts three of five steps between an AI answer and revenue. Here is where Search Console's AI click data stops. The post Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t appeared first on Search Engine Journal .
+
+## 原文正文
+
+Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t Skip to content
+
+- SEJ
+
+- ⋅
+
+- SEO
+
+## Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t
+
+What the new Search Console numbers count, and what they still can’t tell you about revenue.
+
+Google added clicks and click-through rate to the generative AI reports in Search Console on Dec. 1, which means a site owner can now see how many visits Google’s AI answers sent, counted by Google and delivered for free. Those reports launched on June 3 with impressions only, so for six months you could see that a link to your site had been shown inside an AI Overview or AI Mode and learn nothing about whether anyone used it.
+
+A quick disclosure: I run CitationIQ, a company that measures AI visibility, and I built Bing Webmaster Tools at Microsoft, so I’m obviously invested in this space.
+
+### Google Said Nothing Changed, Then Shipped A Second Set Of Numbers
+
+Two posts went up on Google’s Search Central blog that day. In the first , Danny Sullivan told site owners that AI Overviews and AI Mode are built on the same ranking and quality systems as the rest of Search, so the SEO guidance Google has given over the years still applies, and he floated “AI SEO” as a label in the way we already talk about local SEO or image SEO. Google’s optimization guide makes the same point in fewer words, answering the question of whether SEO is still relevant for generative AI search with “In short, yes!”
+
+In the second , the Search Console team gave AI search its own measurement. Clicks and average CTR now sit beside impressions in the generative AI reports for Search and Discover. A new card groups AI queries by meaning and reports impression share , which is how often the AI answers on a topic included at least one link to your site. The same reporting now extends to a brand’s verified YouTube, Instagram, TikTok and X properties , and a combined view across a company’s properties is rolling out.
+
+Both posts are accurate, and read together they say something neither says alone. Companies do not build separate reports, a separate share metric, and separate documentation for work that is identical to the work they already measured. The measurement tells you more than the label about where Google is investing, and it changes what you can report upward: one more step between an AI answer and revenue is now a counted number, and the step a CMO cares about most still is not.
+
+### 2 Shots, 2 Airballs
+
+Before the useful part, I owe you a correction, and it is not a small one.
+
+On July 19, I wrote that free attribution for organic AI visibility would not come from the platforms. I said it would arrive through the ads door and not the webmaster-tools door, and I told you, in these words, “do not expect it anywhere.” On Nov. 29, I corrected the OpenAI half of that, after OpenAI opened a free business dashboard that needs no ads account. Two days later Google did the same thing through Search Console. I wasn’t a little off. I was wrongmaxxing , to borrow Dictionary.com’s word of the year: the same bad call about two different companies, both corrected inside five months.
+
+The second miss is smaller and faster. That Nov. 29 article told you Google’s report had no click metric and showed nothing about what people asked. That sentence had a shelf life of two days.
+
+I could point out that what Google delivered is narrower than what I said would never come, and I will describe those limits in a moment because you need them to use the data. They do not rescue the forecast. I said the door would stay shut, and it opened.
+
+What the misses show matters more than the misses themselves, I think. Google went from no AI reporting to impressions in June , and from impressions to clicks, CTR and topic share by December. A forecast I gave a 12- to 24-month horizon was overtaken in four and a half. If you are planning around how these platforms behave, plan in quarters, and write the date next to every assumption.
+
+### What The New Numbers Count, And Where They Stop
+
+The definitions are short. Google’s help page defines a click as a user clicking through to your site from a generative AI feature in Search, and CTR is those clicks divided by AI impressions. The features covered are AI Overviews and AI Mode. The Gemini app is not included, and neither is anything outside Google.
+
+The limits are what you need before any of this goes on a slide. Google does not show the individual questions people asked, on the grounds that AI queries are long, conversational, and often unique, and exposing them would not meet its privacy standards. You get query groups instead, which are clusters of similar questions sorted into top, rising and falling. Impression share arrives as one of five bands, from zero to 20% up through 80% to 100%, and only for groups with more than 100 impressions. That card is still rolling out to a subset of properties. A site with too few AI impressions may not see the report at all, and a site that has opted out of Google’s generative AI features will not see it either.
+
+One more point, on arithmetic. The help page says the AI report draws on the same Web search data as the main Performance report. I read that to mean the AI clicks are a slice of the Search clicks you already had, now visible on their own, and not an addition to them.
+
+I covered how Google, OpenAI, and Microsoft each count a different event two weeks ago, so I will not repeat it here beyond one reminder: these are Google’s numbers about Google’s surfaces.
+
+### Why Google Is Building This
+
+This section is my opinion, and Google has said none of it.
+
+Google has a commercial reason to tell you that AI search is still SEO and a commercial reason to give you AI data, and they are the same reason. The first keeps the people who supply the web’s content working the way Search has always needed them to work. The second gives those people a number to manage, and people invest in what they can count. A business that can see its AI clicks will try to raise them, which means producing more of what AI Overviews and AI Mode can use, verifying its social and video accounts inside Search Console, and staying opted in, because opting out removes the report. Every one of those decisions is reasonable for the business. Every one also serves Google’s long-term position as the place where answers get assembled.
+
+That is why I think “ good GEO is just good SEO ” undersells what is happening. The foundations do overlap, and nobody should abandon them. But the unit of success has moved from holding a position on a page to being included in an answer, and Google itself now measures that inclusion separately, with its own clicks, its own share metric, and its own guidance. When the company that says nothing changed builds a second dashboard, I would follow the dashboard. Use the data, and know why it exists.
+
+### 5 Steps From An AI Answer To Revenue
+
+For anyone who has to explain AI visibility to a CEO or CFO , the question is what a recommendation inside an AI answer is worth. Gartner’s 2026 CMO Spend Survey found marketing budgets flat at 7.8% of company revenue, with 15.3% of that budget already going to AI, so the return on that spend is going to be asked about.
+
+There are five steps between an AI answer and a sale, and it helps to be exact about who counts each one. The first is that your link was shown in an answer. The second is how much of a topic’s answers you appear in. The third is that someone clicked. The fourth is what that visitor did on your site. The fifth is the buyer who read the answer, saw your name, never clicked, and came back days later through a branded search, a typed URL, or a call to sales .
+
+Google now counts three of the five steps between an AI answer and a sale: whether your link was shown, how often answers on a topic included it, and whether it was clicked. Your own analytics counts the fourth. Nobody counts the fifth, and the fifth is where most of the revenue question sits , because the more completely an AI answer resolves a question, the fewer people need to click at all.
+
+On the fourth step, there is early evidence that the visits are good ones. A Microsoft Clarity study of more than 1,200 publisher and news sites found visitors referred by AI assistants signing up at 1.66%, against 0.15% for search. Treat that as direction and not as a multiplier. It covers assistants such as ChatGPT and Copilot and not Google’s AI features; it measures sign-ups and subscriptions on publisher sites, and it comes from a company that sells the analytics product.
+
+On the fifth step, the industry is already saying where it is stuck. In the IAB’s September outlook , 48% of ad buyers said measuring brand visibility and citations inside AI tools was their most common approach, and 45% named comparing AI-driven customer journeys with traditional ones as their top measurement challenge. Measuring from outside the platforms, across engines, is the work I founded CitationIQ to do, and it tells you whether and how you are being recommended. It does not tell you what that recommendation brought in. That part is still inference, and it should be reported as inference.
+
+### What To Put In The Report That Goes Upward
+
+- Name every number by what it counts and where it came from. Write “Google AI clicks, from Search Console” and not “AI traffic.” A reader who sees the source can judge the number, and a reader who sees a blended label cannot.
+
+- Do not add Google’s AI clicks to your Search clicks. They are already inside that total. Show them as a share of it, so leadership sees how much of your existing Search traffic now arrives through AI answers.
+
+- Report impression share as the band Google gives you. If the band is 20% to 40%, write 20% to 40%. Converting it to a single figure such as 30 invents precision Google did not provide.
+
+- Connect AI clicks to results page by page. Search Console tells you which pages received AI clicks . Your analytics tells you what visitors to those pages did. The two systems do not share a visitor record, so describe the result as an estimate.
+
+- Give the buyer who never clicked a separate line, and state your method. That might be the trend in branded searches, the answers to “ how did you hear about us ,” or a comparison between a period with strong AI visibility and one without. Label it an estimate every time it appears.
+
+- List what the numbers leave out. Google’s report covers AI Overviews and AI Mode. It excludes the Gemini app, every other AI platform, and the individual questions people asked.
+
+Google counts three of the five steps between an AI answer and revenue; your analytics counts the fourth, and the fifth is yours to estimate and to label as an estimate. That is a better position than the one we were in two weeks ago, and I was wrong about how soon it would arrive. I expect to be wrong again, and while I don’t like being wrong, if we’re getting more data, I’ll take that over being right all day long.
+
+More Resources:
+
+- The Generative AI Report Sucks – Let’s Make It Brilliant
+
+- How To Measure AI Search Visibility
+
+- Google’s New AI Click Data: Early Numbers From Real Websites
+
+This post was originally published on Duane Forrester Decodes .
+
+Featured Image: DaraSoy/Shutterstock
+
+Category SEO AI Search
+
+Read Full Bio
+
+Duane Forrester Founder and CEO at UnboundAnswers.com
+
+Duane Forrester is the Founder and CEO of UnboundAnswers.com, a consultancy helping businesses adapt to the realities of AI-powered search and digital discovery.
+
+## 原文链接
+
+[Read original](https://www.searchenginejournal.com/google-now-counts-the-clicks-from-ai-answers-i-said-it-wouldnt/601378/)

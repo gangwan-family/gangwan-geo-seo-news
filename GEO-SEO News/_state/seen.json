@@ -96,6 +96,14 @@
       "title": "Introducing Playground: Create and play custom games",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/"
     },
+    "google-ai-blog:2311d667b1478598ef1e434a0e20694c4fb3aca6": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-18/Google’s 2026 year in review Research breakthroughs for the agentic era.md",
+      "published": "2026-12-18T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
     "google-ai-blog:23fca7e7282563139d3420d9faf4a7e889aa9939": {
       "first_seen": "2026-07-22T22:32:54.477338+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-07-22/3 Google updates from Galaxy Unpacked 2026.md",
@@ -1328,6 +1336,14 @@
       "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
       "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows"
     },
+    "openai-news:3aeade938fbaf241e01abdb78a72c496f2c8f83a": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/Introducing GPT-Live-1.2 with full-duplex video.md",
+      "published": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
     "openai-news:3b5f2688fec1191a6e1065794360de4557d49aa5": {
       "first_seen": "2026-09-01T23:26:13.848773+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-09-01/How AI-native companies turn workflows into operating capability.md",
@@ -1976,6 +1992,14 @@
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report"
     },
+    "openai-news:73dd2a7b8870ab5889b15f600137bef6535e2cb3": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/Market beyond your means.md",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
     "openai-news:73fafdf6f45f6a4122d4bc25473c2af16ea942de": {
       "first_seen": "2026-09-23T23:48:48.617752+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-09-23/Airbnb widens access to GPT-6 Astra and OpenAI frontier models.md",
@@ -2031,6 +2055,14 @@
       "source": "OpenAI News",
       "title": "Our approach to EU text provenance rules",
       "url": "https://openai.com/index/eu-text-provenance"
+    },
+    "openai-news:7937d54a3be5daec3de13cfff543576a1791928e": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/Staying in the loop Measuring human oversight of agent-mediated AI research.md",
+      "published": "2026-12-18T11:30:00+00:00",
+      "source": "OpenAI News",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     "openai-news:7a364f356aab49466020015082ef4122a7394f52": {
       "first_seen": "2026-10-20T00:28:18.688219+00:00",
@@ -2143,6 +2175,14 @@
       "source": "OpenAI News",
       "title": "The full stack behind abundant intelligence",
       "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence"
+    },
+    "openai-news:82e2ef08ecd121b59057ba02ba7c8e9b22abe595": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/How a small wealth firm puts ChatGPT, Codex, and dots to work.md",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     "openai-news:833934ee3b25f4a5a86f48ec49864f551bf31930": {
       "first_seen": "2026-08-07T22:03:28.633300+00:00",
@@ -3040,6 +3080,14 @@
       "title": "How we built a realtime system for responsive voice AI in six months",
       "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live"
     },
+    "openai-news:d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/Qodo reviews code 1.5x as fast with 50% fewer tokens.md",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
     "openai-news:d1318183fe172893638959c7661c0c781ed07c8d": {
       "first_seen": "2026-11-14T01:31:15.977411+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-11-13/Shield helps technicians hand off legacy portal work with OpenAI.md",
@@ -3143,6 +3191,22 @@
       "source": "OpenAI News",
       "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
       "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts"
+    },
+    "openai-news:d7e1ba763c15f50e2e24fe5c0ae9290c412459e5": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/How we built Intelligent UI in ChatGPT.md",
+      "published": "2026-12-18T08:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    "openai-news:d89c0cd582d77935a1811798049babc5e338cea2": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-18/From better models to faster inference with Etched.md",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     "openai-news:da55f7d7bd9decaab106ee015dff29c37cee5a81": {
       "first_seen": "2026-08-25T21:50:45.285434+00:00",
@@ -3799,6 +3863,14 @@
       "source": "Search Engine Journal",
       "title": "Baidu Now Measures AI Citations: Here’s What SEOs Should (And Shouldn’t) Read Into It via @sejournal, @MPentzek",
       "url": "https://www.searchenginejournal.com/baidu-now-measures-ai-citations-heres-what-seos-should-and-shouldnt-read-into-it/590276/"
+    },
+    "search-engine-journal:09a778919647bdd1a86a44fe1be3ffd3f0d10d21": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-18/Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-18T14:01:14+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/"
     },
     "search-engine-journal:0a22aa2cccf600f6a143788f56206ff2eb60d668": {
       "first_seen": "2026-09-16T23:41:51.317632+00:00",
@@ -8936,6 +9008,14 @@
       "title": "Customer Lifecycle Goals: The Good, The Bad, The Ugly",
       "url": "https://www.searchenginejournal.com/customer-lifecycle-goals-the-good-the-bad-the-ugly/588192/"
     },
+    "search-engine-journal:d4d08712b38af10178a520186dfdca5679d9be91": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-18/Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-18T13:07:30+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google’s December 2026 Core Update Finishes Rolling Out via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/"
+    },
     "search-engine-journal:d4fd3c01f74d0d057ec74d7d113d018b1e5c9d37": {
       "first_seen": "2026-11-10T03:40:11.079103+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-09/Create More Helpful Content For AI Search With 9 Practical Workflows [Webinar] via @sejournal, @hethr_campbell.md",
@@ -9055,6 +9135,22 @@
       "source": "Search Engine Journal",
       "title": "YouTube Views Rose While Long-Form Ad Revenue Fell, Data Shows via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/youtube-views-rose-while-long-form-ad-revenue-fell-data-shows/584040/"
+    },
+    "search-engine-journal:db3b1f77fa032b3c2ace0ed143572c6eb5918b03": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-18/How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe.md",
+      "published": "2026-12-18T13:00:27+00:00",
+      "source": "Search Engine Journal",
+      "title": "How Many Conversions Sell A Car – The PPC Measurement Question To Ask via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/"
+    },
+    "search-engine-journal:db6062422f4e77b7061c6396160aff287ce80f85": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-18/US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet.md",
+      "published": "2026-12-18T18:00:47+00:00",
+      "source": "Search Engine Journal",
+      "title": "US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet",
+      "url": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/"
     },
     "search-engine-journal:db607f391c71e1d2f6216c13f40cad82ef580ea1": {
       "first_seen": "2026-10-27T00:38:14.123295+00:00",
@@ -9471,6 +9567,14 @@
       "source": "Search Engine Journal",
       "title": "Google Is AI Mode’s No. 2 Cited Domain, Data Shows via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-is-ai-modes-no-2-cited-domain-data-shows/582941/"
+    },
+    "search-engine-journal:e9542cf97c33266fe47637941d4c8fb46ff49eb3": {
+      "first_seen": "2026-12-19T00:45:27.462346+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-18/Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW.md",
+      "published": "2026-12-18T15:00:08+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google, Bing & ChatGPT Count AI Visibility 3 Different Ways – None Show The Prompt via @sejournal, @TaylorDanRW",
+      "url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/"
     },
     "search-engine-journal:e9c2d0dbc1bff5370bc35e359adbc97398d75237": {
       "first_seen": "2026-12-17T01:50:47.088908+00:00",
@@ -10849,6 +10953,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-18T00:50:57.966881+00:00",
+  "last_run_at": "2026-12-19T00:45:27.462346+00:00",
   "version": 1
 }

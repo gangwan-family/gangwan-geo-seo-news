@@ -1192,6 +1192,14 @@
       "title": "Build more responsive apps with the Decisions API",
       "url": "https://openai.com/index/decisions-api"
     },
+    "openai-news:28d968d7b7b008c06ca7a23da717a787f52f92ef": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-22/Opening an OpenAI Office in Canada.md",
+      "published": "2026-12-22T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
     "openai-news:296d33defd03a1b2463973471461c0abc893e728": {
       "first_seen": "2026-09-14T23:55:09.799509+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-09-14/How Fyxer built an AI executive assistant people trust.md",
@@ -2688,6 +2696,14 @@
       "title": "OpenAI joins PORTS-Pike project",
       "url": "https://openai.com/index/openai-joins-ports-pike-project"
     },
+    "openai-news:aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-22/The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra.md",
+      "published": "2026-12-22T19:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
     "openai-news:afca402187c86ebe253c59313a26ce4bef235816": {
       "first_seen": "2026-08-27T00:55:07.763088+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-08-20/Introducing Intelligence Age.md",
@@ -2903,6 +2919,14 @@
       "source": "OpenAI News",
       "title": "Franklin Templeton uses OpenAI to support investment research",
       "url": "https://openai.com/index/franklin-templeton"
+    },
+    "openai-news:c0efd3bb69fc754a35e0e3afb043f781698860b8": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-22/An update on OpenAI’s approach to safety cases.md",
+      "published": "2026-12-22T12:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update"
     },
     "openai-news:c3aa33826442d0f0cc3fa5d142dd086e756ace1e": {
       "first_seen": "2026-09-12T23:07:29.401235+00:00",
@@ -5120,6 +5144,14 @@
       "title": "AI Mode Queries Are 3X Longer – Why Your Page Should Lead With The Answer via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/ai-mode-queries-are-3x-longer-the-case-for-leading-with-the-answer/585990/"
     },
+    "search-engine-journal:38b12abe3d8d8e5ce55ff3e56001e5af099ceac4": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing.md",
+      "published": "2026-12-22T15:00:57+00:00",
+      "source": "Search Engine Journal",
+      "title": "How Multi-Location Brands Can Prepare For Scale In ChatGPT Business Hub via @sejournal, @krystal_taing",
+      "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/"
+    },
     "search-engine-journal:3968862c28e6a01600f3cd75353a7518f616ff64": {
       "first_seen": "2026-11-17T04:02:00.145005+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-17/Google’s Ask Maps Starts Finding Appointments & Calling Businesses via @sejournal, @MattGSouthern.md",
@@ -6216,6 +6248,14 @@
       "title": "Google Confirms November 2026 Core Update Is Complete via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/"
     },
+    "search-engine-journal:650f57fec85fcef6ef949d10d867ed7d82ab72ea": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/1 PMax Campaign, 3 ROAS Numbers – How We Use Each One.md",
+      "published": "2026-12-22T18:00:38+00:00",
+      "source": "Search Engine Journal",
+      "title": "1 PMax Campaign, 3 ROAS Numbers – How We Use Each One",
+      "url": "https://www.searchenginejournal.com/1-pmax-campaign-3-roas-numbers-how-we-use-each-one/600917/"
+    },
     "search-engine-journal:652a2088b7915760a4e19751248a8d5fca95049e": {
       "first_seen": "2026-08-28T05:30:34.018543+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-27/We Analyzed 107 Million AI Answers. Here’s Where Each Industry’s Citations Actually Come From via @sejournal, @trendos_com.md",
@@ -6568,6 +6608,14 @@
       "title": "Reddit Preserved The Part Of The Internet We Broke via @sejournal, @brentcsutoras",
       "url": "https://www.searchenginejournal.com/reddit-preserved-the-part-of-the-internet-we-broke/585485/"
     },
+    "search-engine-journal:734b9aea9942ae0662bf5be7dc591bbb7c54d3af": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/SEO & AI Search Jobs 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-22T23:30:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "SEO & AI Search Jobs: 28% Of Titles Now Say AEO, GEO Or AI Search via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/"
+    },
     "search-engine-journal:73acd00e982470bd6e73e4033b0db2ad86817ead": {
       "first_seen": "2026-11-25T04:23:37.744508+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-24/Google’s Expansion Of Personal Intelligence Will Change SEO via @sejournal, @martinibuster.md",
@@ -6655,6 +6703,14 @@
       "source": "Search Engine Journal",
       "title": "WordPress Co-Founder Matt Mullenweg Ousted From Automattic via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/wordpress-co-founder-matt-mullenweg-ousted-from-automattic/589009/"
+    },
+    "search-engine-journal:767618497ec3e0007b92134d4468dad76dd5571f": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh.md",
+      "published": "2026-12-22T13:00:32+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI Can’t Recommend What It Can’t Verify – AI Visibility Is A Vanity Metric via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/"
     },
     "search-engine-journal:776dab6c43b552bd92a1cbb002d4b296cc63c5d2": {
       "first_seen": "2026-08-11T22:10:16.282913+00:00",
@@ -7040,6 +7096,14 @@
       "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants via @sejournal, @andrealpar",
       "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/"
     },
+    "search-engine-journal:869c3edc9c8a1e8e1e6ea60244d09145ecede4e4": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/Google Visibility In December Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-22T22:30:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Visibility In December: Reddit Down, Yelp And YouTube Up via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/"
+    },
     "search-engine-journal:8731580d9df442262609bfd27e42978c0c63811e": {
       "first_seen": "2026-12-15T15:31:16.097177+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-12-14/How Small Businesses Can Build An SEO-Ready Website With AI.md",
@@ -7335,6 +7399,14 @@
       "source": "Search Engine Journal",
       "title": "How To Measure Your Brand’s Visibility In AI Answers (And Fix What You Find)",
       "url": "https://www.searchenginejournal.com/measure-brand-ai-visibility-hubspot-spa/588040/"
+    },
+    "search-engine-journal:91baa0508b88b3470ab0799f4a7b3c49eac04601": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-22T21:09:52+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Server Lets AI Assistants Query Search Console Data via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/"
     },
     "search-engine-journal:925d4cd4c1a8a09f07b1b957f174943d3ba8da06": {
       "first_seen": "2026-09-22T00:11:50.118725+00:00",
@@ -9056,6 +9128,14 @@
       "title": "6 Months Into ChatGPT Ads, Advertisers Still Don’t Know What ‘Good’ Looks Like via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/"
     },
+    "search-engine-journal:d2d15caa3cdfda44fca525a61aac3ad9b2b5e271": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-23T00:30:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Your WordPress New-Tab Links May Still Send No Referrer via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/"
+    },
     "search-engine-journal:d2db2d8200de5ed3eb1eb9252f375609f8221b24": {
       "first_seen": "2026-07-23T22:31:00.448317+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-23/Pichai Says Google Needs Gemini 4 To Compete At The Frontier via @sejournal, @MattGSouthern.md",
@@ -9495,6 +9575,14 @@
       "source": "Search Engine Journal",
       "title": "89% Of AI Search Demand Has No Clear Owner: Use This Before The Window Closes via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/89-of-ai-search-demand-has-no-clear-owner-use-this-before-the-window-closes/583255/"
+    },
+    "search-engine-journal:e317bcce008f5c76e3c1c6c902755e393adafedf": {
+      "first_seen": "2026-12-23T01:30:51.814801+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-22/Your AI Prompt Isn’t The Search Query via @sejournal, @chrisgreenseo.md",
+      "published": "2026-12-22T20:00:30+00:00",
+      "source": "Search Engine Journal",
+      "title": "Your AI Prompt Isn’t The Search Query via @sejournal, @chrisgreenseo",
+      "url": "https://www.searchenginejournal.com/your-ai-prompt-isnt-the-search-query/602358/"
     },
     "search-engine-journal:e3565c75cc93518a3dc0e601a551daa6e6ed0f4c": {
       "first_seen": "2026-11-13T01:59:13.004788+00:00",
@@ -11081,6 +11169,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-22T02:46:19.219936+00:00",
+  "last_run_at": "2026-12-23T01:30:51.814801+00:00",
   "version": 1
 }

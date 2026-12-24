@@ -1512,6 +1512,14 @@
       "title": "Sharing AI progress in mathematics",
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics"
     },
+    "openai-news:47c8b3394061b9a3d5ea401b2c35f50a9309a16e": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/OpenAI News/2026-12-23/Animating worlds.md",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source": "OpenAI News",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds"
+    },
     "openai-news:4879819590782b03bb41bffc1653e179d4a163a4": {
       "first_seen": "2026-07-31T22:32:16.940991+00:00",
       "path": "GEO-SEO News/OpenAI News/2026-07-31/Univé builds an AI-ready workforce.md",
@@ -4080,6 +4088,14 @@
       "title": "Google’s Documentation Refresh Offers Ideas For SEO Content Updates via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/googles-documentation-refresh-offers-seo-lessons-on-content-updates/584464/"
     },
+    "search-engine-journal:1054b42a2741bb3533fcb052afceda5b83dcabd5": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-23T16:30:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "Dynamic Callouts Can Now Run As Google Ads Headlines via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/dynamic-callouts-can-now-run-as-google-ads-headlines/602821/"
+    },
     "search-engine-journal:10b84475cf330fed8ed0b66c306ad9b0f7652a9d": {
       "first_seen": "2026-07-21T03:32:10.214983+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-18/Google Claims AI Search Sends Quality Clicks, Without Sharing Data via @sejournal, @MattGSouthern.md",
@@ -4287,6 +4303,14 @@
       "source": "Search Engine Journal",
       "title": "Businesses Treat Your AI Agent 3 Different Ways via @sejournal, @slobodanmanic",
       "url": "https://www.searchenginejournal.com/businesses-treat-your-ai-agent-3-different-ways/595483/"
+    },
+    "search-engine-journal:189806d13cfbfb5eec6c9a5aec3bbdf932720479": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out.md",
+      "published": "2026-12-23T18:00:42+00:00",
+      "source": "Search Engine Journal",
+      "title": "Marketing Problem Or Product Problem – We Paused Ads In 12 States To Find Out",
+      "url": "https://www.searchenginejournal.com/marketing-problem-or-product-problem-we-paused-ads-in-12-states-to-find-out/599679/"
     },
     "search-engine-journal:18e1c744a922d70165f45a05ae8063bc8081328a": {
       "first_seen": "2026-09-18T23:25:06.353737+00:00",
@@ -5168,6 +5192,14 @@
       "title": "WordPress 7.1.3 Fixes 7 Vulnerabilities And 1 Critical Flaw via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/wordpress-7-1-3-fixes-7-vulnerabilities-and-1-critical-flaw/592109/"
     },
+    "search-engine-journal:39c6fad01a7177da87abaec9341c7379e9075a0b": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-23T13:04:55+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google To Require Permission For AI Agents In Display & Video 360 via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/"
+    },
     "search-engine-journal:39cd57a88529c1e34e4621c738504066183c110e": {
       "first_seen": "2026-07-22T22:32:54.477338+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-22/Beyond Brand Sovereignty How To Build An AI-Ready Source Of Truth via @sejournal, @billhunt.md",
@@ -5559,6 +5591,14 @@
       "source": "Search Engine Journal",
       "title": "MIT & Harvard Data Show How SEO And Paid Media Managers Become Directors via @sejournal, @gregjarboe",
       "url": "https://www.searchenginejournal.com/mit-harvard-data-show-how-seo-and-paid-media-managers-become-directors/590669/"
+    },
+    "search-engine-journal:48d7c35c90e56d18da31d721b35f1959e1715b9e": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-23T23:22:03+00:00",
+      "source": "Search Engine Journal",
+      "title": "Major Brand Accused Of Prompt Injection Over Its AI Agent File via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/"
     },
     "search-engine-journal:490b31e7ed9929eef804597329a34a7f825e751c": {
       "first_seen": "2026-11-25T04:23:37.744508+00:00",
@@ -5999,6 +6039,14 @@
       "source": "Search Engine Journal",
       "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
       "url": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/"
+    },
+    "search-engine-journal:5b8fb2d6a1cf50f039e148bdad7cded468f608f6": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt.md",
+      "published": "2026-12-23T15:00:39+00:00",
+      "source": "Search Engine Journal",
+      "title": "Stop Chasing Prompt Volume And Start Understanding Customer Problems via @sejournal, @billhunt",
+      "url": "https://www.searchenginejournal.com/stop-chasing-prompt-volume-and-start-understanding-customer-problems/595826/"
     },
     "search-engine-journal:5bffaeab92577514525570da3d50339a69ad1264": {
       "first_seen": "2026-09-10T23:17:04.219816+00:00",
@@ -6895,6 +6943,14 @@
       "source": "Search Engine Journal",
       "title": "Blind Spot In AI Tracking: Everyday Prompts Missed Deal Changes via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/"
+    },
+    "search-engine-journal:7eb023fcb2cfaa8daa90ff7299c152444d55f85f": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix).md",
+      "published": "2026-12-23T13:00:43+00:00",
+      "source": "Search Engine Journal",
+      "title": "Why Reddit Still Matters For Organic Discovery (Even With AI In The Mix)",
+      "url": "https://www.searchenginejournal.com/why-reddit-still-matters-for-organic-discovery-even-with-ai-in-the-mix/600948/"
     },
     "search-engine-journal:7eb225535a48a2e5593fcee5a626fe7b0c466421": {
       "first_seen": "2026-09-22T00:11:50.118725+00:00",
@@ -7880,6 +7936,14 @@
       "title": "The Technical Signals AI Search Uses That Most SEOs Still Aren’t Optimizing",
       "url": "https://www.searchenginejournal.com/the-technical-signals-ai-search-uses-that-most-seos-still-arent-optimizing/586381/"
     },
+    "search-engine-journal:a400d53d3e3961f978fa5a77a37544c6c52765ba": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe.md",
+      "published": "2026-12-23T20:00:43+00:00",
+      "source": "Search Engine Journal",
+      "title": "Holiday Gift Orders Skew Google Ads Data – 5 Settings To Fix Before January via @sejournal, @gregjarboe",
+      "url": "https://www.searchenginejournal.com/holiday-gift-orders-skew-google-ads-data-5-settings-to-fix-before-january/602034/"
+    },
     "search-engine-journal:a4088c902508c837e819c5580f0350b9c795fb06": {
       "first_seen": "2026-10-31T00:54:29.454493+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-10-30/Shopify Now Lets Stores Pay The Company Behind Your AI Shopping Agent via @sejournal, @slobodanmanic.md",
@@ -8568,6 +8632,14 @@
       "title": "Google Says Back Button Hijacking Policy Covers Social Visits via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-back-button-hijacking-policy-social-visits/598592/"
     },
+    "search-engine-journal:bba43648add38011a7f4f7fb03963f28e759567c": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/2027 Local Search The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell.md",
+      "published": "2026-12-23T15:04:45+00:00",
+      "source": "Search Engine Journal",
+      "title": "2027 Local Search: The New KPIs Replacing Rank Tracking via @sejournal, @hethr_campbell",
+      "url": "https://www.searchenginejournal.com/2027-local-search-the-new-kpis-replacing-rank-tracking/601729/"
+    },
     "search-engine-journal:bc15186f1bc443e65c1f9cd28c01bcdc287f799b": {
       "first_seen": "2026-08-19T21:47:32.784799+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-08-19/How To Track Google AI Mode Traffic In Search Console via @sejournal, @suganthan.md",
@@ -8823,6 +8895,14 @@
       "source": "Search Engine Journal",
       "title": ".Org Sites Are 34% Likelier To Generate Ecommerce Revenue Than .Com via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/org-sites-are-34-likelier-to-generate-ecommerce-revenue-than-com/587082/"
+    },
+    "search-engine-journal:cab3920dde3a4c2828a47905961cb16ef448414b": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off random via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-23T21:34:31+00:00",
+      "source": "Search Engine Journal",
+      "title": "Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off /random/ via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/wordpress-7-2-adoption-random-post-redirect/602654/"
     },
     "search-engine-journal:cac5241acf327fa4fb8d5f1a273b45414249ee0a": {
       "first_seen": "2026-10-14T00:25:47.157666+00:00",
@@ -9351,6 +9431,14 @@
       "source": "Search Engine Journal",
       "title": "Google Ads Expands Customer Lifecycle Goals In Search And Shopping via @sejournal, @brookeosmundson",
       "url": "https://www.searchenginejournal.com/google-ads-expands-customer-lifecycle-goals-in-search-and-shopping/594458/"
+    },
+    "search-engine-journal:db63d0ad2df9e948cf756ab1fca96c77dad2e503": {
+      "first_seen": "2026-12-24T01:37:33.942439+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-24/Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-24T01:08:15+00:00",
+      "source": "Search Engine Journal",
+      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/"
     },
     "search-engine-journal:dc6c5c7352d5a8174221d4ee65ec8e89c83f2c49": {
       "first_seen": "2026-11-08T00:48:36.592870+00:00",
@@ -11169,6 +11257,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-23T01:30:51.814801+00:00",
+  "last_run_at": "2026-12-24T01:37:33.942439+00:00",
   "version": 1
 }

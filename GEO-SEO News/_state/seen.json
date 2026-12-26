@@ -5936,6 +5936,14 @@
       "title": "Google Changed Its Helpful Content Guidelines To Emphasize Good ‘Main Content’ via @sejournal, @marie_haynes",
       "url": "https://www.searchenginejournal.com/google-changed-its-helpful-content-guidelines-to-emphasize-good-main-content/591943/"
     },
+    "search-engine-journal:53f0920cc5b56ec32d05d8de2d4180296e0843c0": {
+      "first_seen": "2026-12-26T01:26:38.057498+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-25/All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-25T13:00:00+00:00",
+      "source": "Search Engine Journal",
+      "title": "All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/"
+    },
     "search-engine-journal:5497786254cf89bd3d79f0f3f5abdc9b15c98165": {
       "first_seen": "2026-09-09T23:23:40.610777+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-09-09/The AI Citation Mistake Optimizing For Google, Not For Sources via @sejournal, @lorenbaker.md",
@@ -7031,6 +7039,14 @@
       "source": "Search Engine Journal",
       "title": "Your GA4 May Not Credit Traffic From Slack, Vimeo Or Claude via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/"
+    },
+    "search-engine-journal:80f672b04a961b2140d9b4d873f56efb9d9a5097": {
+      "first_seen": "2026-12-26T01:26:38.057498+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-25/How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern.md",
+      "published": "2026-12-25T02:25:03+00:00",
+      "source": "Search Engine Journal",
+      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/"
     },
     "search-engine-journal:813c1da851866d5512ab348d08e3765cd3dc0f75": {
       "first_seen": "2026-08-07T01:03:13.764774+00:00",
@@ -11305,6 +11321,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-25T01:29:33.123303+00:00",
+  "last_run_at": "2026-12-26T01:26:38.057498+00:00",
   "version": 1
 }

@@ -229,7 +229,7 @@
             "day": 25,
             "in_month": true,
             "has_posts": true,
-            "count": 1,
+            "count": 3,
             "url": "/date/2026-12-25/"
           },
           {
@@ -312,7 +312,7 @@
         {
           "date": "2026-12-25",
           "day": 25,
-          "count": 1,
+          "count": 3,
           "url": "/date/2026-12-25/",
           "sources": [
             "Search Engine Journal"

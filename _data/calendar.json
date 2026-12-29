@@ -254,9 +254,9 @@
             "date": "2026-12-28",
             "day": 28,
             "in_month": true,
-            "has_posts": false,
-            "count": 0,
-            "url": ""
+            "has_posts": true,
+            "count": 9,
+            "url": "/date/2026-12-28/"
           },
           {
             "date": "2026-12-29",
@@ -309,6 +309,17 @@
         ]
       ],
       "days": [
+        {
+          "date": "2026-12-28",
+          "day": 28,
+          "count": 9,
+          "url": "/date/2026-12-28/",
+          "sources": [
+            "Google AI Blog",
+            "Search Engine Journal",
+            "Semrush Blog"
+          ]
+        },
         {
           "date": "2026-12-25",
           "day": 25,

@@ -64,6 +64,14 @@
       "title": "Southeast Asia’s digital economy to hit $368 billion",
       "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/"
     },
+    "google-ai-blog:17a126bdef40b599804157098de1c3e7bffc9283": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-29/60 of our biggest announcements in 2026.md",
+      "published": "2026-12-29T15:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
     "google-ai-blog:1852061b5cf6950bdd513580924925feac3d6e96": {
       "first_seen": "2026-09-10T23:17:04.219816+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-09-10/3 ways to prep for your next big race with Search.md",
@@ -392,6 +400,14 @@
       "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
     },
+    "google-ai-blog:8f5e311dbe3680de7b3de4f1f62baf56736b0db7": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Google AI Blog/2026-12-29/The latest AI news we announced in December 2026.md",
+      "published": "2026-12-29T15:00:00+00:00",
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
     "google-ai-blog:928c08785b292a8ecd7d202678538c3af74e07a2": {
       "first_seen": "2026-08-04T22:33:41.749245+00:00",
       "path": "GEO-SEO News/Google AI Blog/2026-08-03/Inside our 353,000-person vibe coding course.md",
@@ -655,6 +671,14 @@
       "source": "Google Search Central Blog",
       "title": "Announcing web multimodal Search performance reporting in Search Console",
       "url": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc"
+    },
+    "google-search-central-blog:38fcad0bfe695632aa88059f1175b41888bf08c4": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Google Search Central Blog/2026-12-29/Thank you, 2026! (With extra confetti and rubber chickens!).md",
+      "published": "2026-12-29T00:00:00+00:00",
+      "source": "Google Search Central Blog",
+      "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+      "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026"
     },
     "google-search-central-blog:4bb4d1b14ebdfde668036575fe7ab2590d675bc8": {
       "first_seen": "2026-11-05T01:33:38.238538+00:00",
@@ -7288,6 +7312,14 @@
       "title": "The AEO Playbook: How to Get Cited & Stay Visible via @sejournal, @hethr_campbell",
       "url": "https://www.searchenginejournal.com/aeo-playbook-get-cited-stay-visible-recap/584926/"
     },
+    "search-engine-journal:89ad6d816cadaa9d8953ec1f0e793c576006fbc8": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-29/Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster.md",
+      "published": "2026-12-29T21:25:48+00:00",
+      "source": "Search Engine Journal",
+      "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/"
+    },
     "search-engine-journal:89e61f934293db8fe83a3aa94fb4d5691091927f": {
       "first_seen": "2026-09-30T00:37:08.848595+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-09-29/ChatGPT Ad CTR Topped 1% In 4 Markets, Not In The U.S. Report via @sejournal, @MattGSouthern.md",
@@ -8984,6 +9016,14 @@
       "title": ".Org Sites Are 34% Likelier To Generate Ecommerce Revenue Than .Com via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/org-sites-are-34-likelier-to-generate-ecommerce-revenue-than-com/587082/"
     },
+    "search-engine-journal:ca7718256b8395f35dc5b4231e10f156029f8b46": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-29/AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh.md",
+      "published": "2026-12-29T13:00:15+00:00",
+      "source": "Search Engine Journal",
+      "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/"
+    },
     "search-engine-journal:cab3920dde3a4c2828a47905961cb16ef448414b": {
       "first_seen": "2026-12-24T01:37:33.942439+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-12-23/Half Of Self-Hosted WordPress Sites Run 7.2. Some Turn Off random via @sejournal, @MattGSouthern.md",
@@ -10032,6 +10072,14 @@
       "title": "Your Site-Wide AI CTR May Understate How Content Pages Do via @sejournal, @MattGSouthern",
       "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/"
     },
+    "search-engine-journal:ebc2396133d3cda9374816b527229bccd63efb38": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-29/WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster.md",
+      "published": "2026-12-29T11:30:16+00:00",
+      "source": "Search Engine Journal",
+      "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/"
+    },
     "search-engine-journal:ec83114f703734571dce8dcf1802aa3a3801d6ca": {
       "first_seen": "2026-07-22T22:32:54.477338+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-22/Why AI Content Stopped Working & What To Do About It [Watch Now] via @sejournal, @hethr_campbell.md",
@@ -10303,6 +10351,14 @@
       "source": "Search Engine Journal",
       "title": "State Of Search 2027: What To Stop, Measure & Fund",
       "url": "https://www.searchenginejournal.com/state-of-search-2027-what-to-stop-measure-fund/589617/"
+    },
+    "search-engine-journal:f7127e5aab1a39f851c1987f786274d1eccba723": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-29/The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh.md",
+      "published": "2026-12-29T18:00:03+00:00",
+      "source": "Search Engine Journal",
+      "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/"
     },
     "search-engine-journal:f714fa17d81aac31753e5830bc842dcbbe69bc70": {
       "first_seen": "2026-11-12T02:20:23.221991+00:00",
@@ -11040,6 +11096,14 @@
       "title": "SEO at scale: How to manage SEO on a large website",
       "url": "https://www.semrush.com/blog/seo-at-scale/"
     },
+    "semrush-blog:a02dc0068427ac42a7738a551bd62a49fafac024": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Semrush Blog/2026-12-29/SEO for vibe-coded websites 9 tips & best practices.md",
+      "published": "2026-12-29T19:14:00+00:00",
+      "source": "Semrush Blog",
+      "title": "SEO for vibe-coded websites: 9 tips & best practices",
+      "url": "https://www.semrush.com/blog/seo-for-vibe-coded-websites/"
+    },
     "semrush-blog:a09f1afc2dbcc34401abcc99908e486aacd58666": {
       "first_seen": "2026-10-08T01:07:43.184860+00:00",
       "path": "GEO-SEO News/Semrush Blog/2026-10-07/Multi-location SEO How to build a scalable strategy.md",
@@ -11079,6 +11143,14 @@
       "source": "Semrush Blog",
       "title": "Semrush vs. Peec AI: Track prompts, or win them?",
       "url": "https://www.semrush.com/blog/semrush-vs-peec-ai/"
+    },
+    "semrush-blog:aaf86e8e994555be67e8f62c3557fce447c2c223": {
+      "first_seen": "2026-12-30T02:00:01.640868+00:00",
+      "path": "GEO-SEO News/Semrush Blog/2026-12-29/How AI describes your pricing (and a 5-step audit).md",
+      "published": "2026-12-29T10:58:00+00:00",
+      "source": "Semrush Blog",
+      "title": "How AI describes your pricing (and a 5-step audit)",
+      "url": "https://www.semrush.com/blog/how-ai-describes-your-pricing/"
     },
     "semrush-blog:ab02559f2acb47914ba0f18b76194fe3dd6348df": {
       "first_seen": "2026-07-21T03:32:10.214983+00:00",
@@ -11393,6 +11465,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-29T03:49:09.937133+00:00",
+  "last_run_at": "2026-12-30T02:00:01.640868+00:00",
   "version": 1
 }

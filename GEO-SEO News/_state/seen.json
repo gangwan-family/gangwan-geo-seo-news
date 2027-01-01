@@ -4000,6 +4000,14 @@
       "title": "Ex-Googler Jeff Dean Explains Design Choices Behind Gemini via @sejournal, @martinibuster",
       "url": "https://www.searchenginejournal.com/ex-googler-jeff-dean-explains-what-users-should-understand-about-gemini/589593/"
     },
+    "search-engine-journal:0a7c410b689fef52025da5d4bb9c5d8ed1eeb398": {
+      "first_seen": "2027-01-01T01:57:45.853206+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-31/Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson.md",
+      "published": "2026-12-31T15:00:01+00:00",
+      "source": "Search Engine Journal",
+      "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027 via @sejournal, @brookeosmundson",
+      "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/"
+    },
     "search-engine-journal:0aabf20ea3558efa47401a338bc5761493dd905e": {
       "first_seen": "2026-07-25T22:26:25.373734+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-07-25/Google Data Compares Gemini & AI Mode Use Against Daily Life via @sejournal, @MattGSouthern.md",
@@ -8840,6 +8848,14 @@
       "title": "When AI Has Nothing On Your Company, It Describes Someone Else via @sejournal, @DuaneForrester",
       "url": "https://www.searchenginejournal.com/when-ai-has-nothing-on-your-company-it-describes-someone-else/587876/"
     },
+    "search-engine-journal:beb0834deada0e7a7f2f8eee0b7699348c3c4838": {
+      "first_seen": "2027-01-01T01:57:45.853206+00:00",
+      "path": "GEO-SEO News/Search Engine Journal/2026-12-31/21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh.md",
+      "published": "2026-12-31T13:00:57+00:00",
+      "source": "Search Engine Journal",
+      "title": "21 SEO Articles From 2026 Worth Reading Again – My Picks As Managing Editor via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/top-reads-of-2026-you-should-read-again/601842/"
+    },
     "search-engine-journal:bed656965c91e16acecbedafd829cd9bf7725646": {
       "first_seen": "2026-11-04T01:31:25.865426+00:00",
       "path": "GEO-SEO News/Search Engine Journal/2026-11-03/Google Says It’s Okay To Block Some JavaScript Resources With Robots.txt via @sejournal, @martinibuster.md",
@@ -11505,6 +11521,6 @@
       "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/"
     }
   },
-  "last_run_at": "2026-12-31T01:48:09.009360+00:00",
+  "last_run_at": "2027-01-01T01:57:45.853206+00:00",
   "version": 1
 }
